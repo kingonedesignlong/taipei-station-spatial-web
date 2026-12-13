@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tpe-spatial-mcp"
+version = "0.1.0"
+description = "台北車站空間導航 MCP Server（內部原型，示意資料）"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    # 1.x 系列：2.x 把 FastMCP 改名、API 也有變動，之後再評估升級
+    "mcp>=1.12,<2",
+    "uvicorn>=0.30",
+    "starlette>=0.40",
+    "jsonschema>=4.20",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[project.scripts]
+tpe-spatial-mcp = "tpe_spatial_mcp.http_app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

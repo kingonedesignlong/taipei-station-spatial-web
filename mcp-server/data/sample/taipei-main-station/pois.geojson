@@ -1,0 +1,771 @@
+{
+ "type": "FeatureCollection",
+ "name": "POI",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "tpe.poi.exit-m3",
+   "properties": {
+    "id": "tpe.poi.exit-m3",
+    "floor_id": "tpe.f.1f",
+    "node_id": "tpe.n.m3",
+    "category": "exit",
+    "operator": "metro",
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.1f-m-exits",
+    "name": {
+     "zh-TW": "捷運 M3 出口",
+     "en": "MRT Exit M3",
+     "ja": "MRT M3出口"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.515476,
+     25.0469519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.exit-m4",
+   "properties": {
+    "id": "tpe.poi.exit-m4",
+    "floor_id": "tpe.f.1f",
+    "node_id": "tpe.n.m4",
+    "category": "exit",
+    "operator": "metro",
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.1f-m-exits",
+    "name": {
+     "zh-TW": "捷運 M4 出口",
+     "en": "MRT Exit M4",
+     "ja": "MRT M4出口"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5169038,
+     25.0469519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.exit-1f-north",
+   "properties": {
+    "id": "tpe.poi.exit-1f-north",
+    "floor_id": "tpe.f.1f",
+    "node_id": "tpe.n.f1n",
+    "category": "exit",
+    "operator": null,
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.1f-hall",
+    "name": {
+     "zh-TW": "北側出入口",
+     "en": "North Entrance",
+     "ja": "北側出入口"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0487736
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.exit-1f-south",
+   "properties": {
+    "id": "tpe.poi.exit-1f-south",
+    "floor_id": "tpe.f.1f",
+    "node_id": "tpe.n.f1s",
+    "category": "exit",
+    "operator": null,
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.1f-hall",
+    "name": {
+     "zh-TW": "南側出入口",
+     "en": "South Entrance",
+     "ja": "南側出入口"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0477711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.tra-ticket-1f",
+   "properties": {
+    "id": "tpe.poi.tra-ticket-1f",
+    "floor_id": "tpe.f.1f",
+    "node_id": "tpe.n.f1tra",
+    "category": "ticket",
+    "operator": "tra",
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.1f-hall",
+    "name": {
+     "zh-TW": "台鐵售票處",
+     "en": "TRA Ticket Office",
+     "ja": "台鉄切符売り場"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5167848,
+     25.048461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.thsr-ticket-1f",
+   "properties": {
+    "id": "tpe.poi.thsr-ticket-1f",
+    "floor_id": "tpe.f.1f",
+    "node_id": "tpe.n.f1th",
+    "category": "ticket",
+    "operator": "thsr",
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.1f-hall",
+    "name": {
+     "zh-TW": "高鐵售票處（1F）",
+     "en": "THSR Ticket Office (1F)",
+     "ja": "台湾高鉄切符売り場（1F）"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5155949,
+     25.048461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.thsr-ticket-b1",
+   "properties": {
+    "id": "tpe.poi.thsr-ticket-b1",
+    "floor_id": "tpe.f.b1",
+    "node_id": "tpe.n.tk",
+    "category": "ticket",
+    "operator": "thsr",
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.b1-hall",
+    "name": {
+     "zh-TW": "高鐵售票處（B1）",
+     "en": "THSR Ticket Office (B1)",
+     "ja": "台湾高鉄切符売り場（B1）"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5157437,
+     25.0486227
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.info-1f",
+   "properties": {
+    "id": "tpe.poi.info-1f",
+    "floor_id": "tpe.f.1f",
+    "node_id": "tpe.n.f1info",
+    "category": "info",
+    "operator": null,
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.1f-hall",
+    "name": {
+     "zh-TW": "1F 服務台",
+     "en": "1F Information Desk",
+     "ja": "1F 案内所"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.048488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.info-b1",
+   "properties": {
+    "id": "tpe.poi.info-b1",
+    "floor_id": "tpe.f.b1",
+    "node_id": "tpe.n.info",
+    "category": "info",
+    "operator": null,
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.b1-hall",
+    "name": {
+     "zh-TW": "B1 服務台",
+     "en": "B1 Information Desk",
+     "ja": "B1 案内所"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0485688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.aed-b1",
+   "properties": {
+    "id": "tpe.poi.aed-b1",
+    "floor_id": "tpe.f.b1",
+    "node_id": "tpe.n.aed",
+    "category": "aed",
+    "operator": null,
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.b1-hall",
+    "name": {
+     "zh-TW": "B1 AED",
+     "en": "B1 AED"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5163981,
+     25.0485688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.toilet-1f",
+   "properties": {
+    "id": "tpe.poi.toilet-1f",
+    "floor_id": "tpe.f.1f",
+    "node_id": "tpe.n.f1wc",
+    "category": "toilet",
+    "operator": null,
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.1f-hall",
+    "name": {
+     "zh-TW": "1F 廁所",
+     "en": "1F Toilets",
+     "ja": "1F トイレ"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {
+     "baby_changing": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5169038,
+     25.047949
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.toilet-b1",
+   "properties": {
+    "id": "tpe.poi.toilet-b1",
+    "floor_id": "tpe.f.b1",
+    "node_id": "tpe.n.wc",
+    "category": "toilet",
+    "operator": null,
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.b1-hall",
+    "name": {
+     "zh-TW": "B1 廁所",
+     "en": "B1 Toilets",
+     "ja": "B1 トイレ"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {
+     "baby_changing": null
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5159817,
+     25.047922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.accessible-toilet-b1",
+   "properties": {
+    "id": "tpe.poi.accessible-toilet-b1",
+    "floor_id": "tpe.f.b1",
+    "node_id": "tpe.n.awc",
+    "category": "accessible_toilet",
+    "operator": null,
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.b1-hall",
+    "name": {
+     "zh-TW": "B1 無障礙廁所",
+     "en": "B1 Accessible Toilet",
+     "ja": "B1 多目的トイレ"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {
+     "wheelchair": true
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161601,
+     25.047922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.food-b1-01",
+   "properties": {
+    "id": "tpe.poi.food-b1-01",
+    "floor_id": "tpe.f.b1",
+    "node_id": "tpe.n.food",
+    "category": "food",
+    "operator": null,
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.b1-hall",
+    "name": {
+     "zh-TW": "（示意）B1 便當店",
+     "en": "(sample) B1 Bento Shop"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5163981,
+     25.047922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.food-b1-02",
+   "properties": {
+    "id": "tpe.poi.food-b1-02",
+    "floor_id": "tpe.f.b1",
+    "node_id": "tpe.n.food2",
+    "category": "food",
+    "operator": null,
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.b1-hall",
+    "name": {
+     "zh-TW": "（示意）B1 咖啡店",
+     "en": "(sample) B1 Coffee Shop"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5162791,
+     25.0477711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.food-1f-01",
+   "properties": {
+    "id": "tpe.poi.food-1f-01",
+    "floor_id": "tpe.f.1f",
+    "node_id": "tpe.n.f1food",
+    "category": "food",
+    "operator": null,
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.1f-hall",
+    "name": {
+     "zh-TW": "（示意）1F 麵包店",
+     "en": "(sample) 1F Bakery"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5156544,
+     25.047949
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.thsr-gate",
+   "properties": {
+    "id": "tpe.poi.thsr-gate",
+    "floor_id": "tpe.f.b1",
+    "node_id": "tpe.n.tg",
+    "category": "gate",
+    "operator": "thsr",
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.b1-hall",
+    "name": {
+     "zh-TW": "高鐵驗票閘門",
+     "en": "THSR Ticket Gates",
+     "ja": "台湾高鉄改札口"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5156842,
+     25.0480837
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.tra-gate",
+   "properties": {
+    "id": "tpe.poi.tra-gate",
+    "floor_id": "tpe.f.b1",
+    "node_id": "tpe.n.rg",
+    "category": "gate",
+    "operator": "tra",
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.b1-hall",
+    "name": {
+     "zh-TW": "台鐵驗票閘門",
+     "en": "TRA Ticket Gates",
+     "ja": "台鉄改札口"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5166956,
+     25.0480837
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.metro-gate",
+   "properties": {
+    "id": "tpe.poi.metro-gate",
+    "floor_id": "tpe.f.b1",
+    "node_id": "tpe.n.mg",
+    "category": "gate",
+    "operator": "metro",
+    "accessible": true,
+    "paid_area": false,
+    "zone_id": "tpe.z.b1-hall",
+    "name": {
+     "zh-TW": "捷運驗票閘門",
+     "en": "MRT Fare Gates",
+     "ja": "MRT改札口"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5166956,
+     25.0485041
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.thsr-platform",
+   "properties": {
+    "id": "tpe.poi.thsr-platform",
+    "floor_id": "tpe.f.b2",
+    "node_id": "tpe.n.tp",
+    "category": "platform",
+    "operator": "thsr",
+    "accessible": true,
+    "paid_area": true,
+    "zone_id": "tpe.z.b2-thsr",
+    "name": {
+     "zh-TW": "高鐵月台",
+     "en": "THSR Platform",
+     "ja": "台湾高鉄ホーム"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5155949,
+     25.0481376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.tra-platform",
+   "properties": {
+    "id": "tpe.poi.tra-platform",
+    "floor_id": "tpe.f.b2",
+    "node_id": "tpe.n.rp",
+    "category": "platform",
+    "operator": "tra",
+    "accessible": true,
+    "paid_area": true,
+    "zone_id": "tpe.z.b2-tra",
+    "name": {
+     "zh-TW": "台鐵月台",
+     "en": "TRA Platform",
+     "ja": "台鉄ホーム"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {}
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5167848,
+     25.0481376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.metro-bl-platform",
+   "properties": {
+    "id": "tpe.poi.metro-bl-platform",
+    "floor_id": "tpe.f.b3",
+    "node_id": "tpe.n.blp",
+    "category": "platform",
+    "operator": "metro",
+    "accessible": true,
+    "paid_area": true,
+    "zone_id": "tpe.z.b3-bl",
+    "name": {
+     "zh-TW": "板南線月台",
+     "en": "Bannan Line Platform",
+     "ja": "板南線ホーム"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {
+     "line": "BL"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0481376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.poi.metro-r-platform",
+   "properties": {
+    "id": "tpe.poi.metro-r-platform",
+    "floor_id": "tpe.f.b4",
+    "node_id": "tpe.n.rdp",
+    "category": "platform",
+    "operator": "metro",
+    "accessible": true,
+    "paid_area": true,
+    "zone_id": "tpe.z.b4-r",
+    "name": {
+     "zh-TW": "淡水信義線月台",
+     "en": "Tamsui-Xinyi Line Platform",
+     "ja": "淡水信義線ホーム"
+    },
+    "hours": null,
+    "description": {
+     "zh-TW": "示意資料，位置與設施未經現場驗證。",
+     "en": "Sample data; location and facilities not verified on site.",
+     "ja": "サンプルデータです。位置と設備は現地で確認していません。"
+    },
+    "facilities": {
+     "line": "R"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0481376
+    ]
+   }
+  }
+ ]
+}

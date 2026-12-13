@@ -1,0 +1,416 @@
+{
+ "type": "FeatureCollection",
+ "name": "Zone",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "tpe.z.1f-hall",
+   "properties": {
+    "id": "tpe.z.1f-hall",
+    "floor_id": "tpe.f.1f",
+    "kind": "hall",
+    "operator": null,
+    "name": {
+     "zh-TW": "1F 大廳",
+     "en": "1F Main Hall"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.5151785,
+       25.0488383
+      ],
+      [
+       121.5172013,
+       25.0488383
+      ],
+      [
+       121.5172013,
+       25.0477603
+      ],
+      [
+       121.5151785,
+       25.0477603
+      ],
+      [
+       121.5151785,
+       25.0488383
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.z.1f-m-exits",
+   "properties": {
+    "id": "tpe.z.1f-m-exits",
+    "floor_id": "tpe.f.1f",
+    "kind": "corridor",
+    "operator": "metro",
+    "name": {
+     "zh-TW": "捷運 M 出口（地面）",
+     "en": "MRT Exits M3/M4 (street level)"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.515238,
+       25.0470596
+      ],
+      [
+       121.5171418,
+       25.0470596
+      ],
+      [
+       121.5171418,
+       25.0467363
+      ],
+      [
+       121.515238,
+       25.0467363
+      ],
+      [
+       121.515238,
+       25.0470596
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.z.b1-hall",
+   "properties": {
+    "id": "tpe.z.b1-hall",
+    "floor_id": "tpe.f.b1",
+    "kind": "hall",
+    "operator": null,
+    "name": {
+     "zh-TW": "B1 轉乘大廳",
+     "en": "B1 Transfer Hall"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.5150892,
+       25.0487844
+      ],
+      [
+       121.5172905,
+       25.0487844
+      ],
+      [
+       121.5172905,
+       25.0477064
+      ],
+      [
+       121.5150892,
+       25.0477064
+      ],
+      [
+       121.5150892,
+       25.0487844
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.z.b1-thsr-paid",
+   "properties": {
+    "id": "tpe.z.b1-thsr-paid",
+    "floor_id": "tpe.f.b1",
+    "kind": "paid_area",
+    "operator": "thsr",
+    "name": {
+     "zh-TW": "高鐵付費區",
+     "en": "THSR paid area"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.515119,
+       25.0481484
+      ],
+      [
+       121.5158924,
+       25.0481484
+      ],
+      [
+       121.5158924,
+       25.047728
+      ],
+      [
+       121.515119,
+       25.047728
+      ],
+      [
+       121.515119,
+       25.0481484
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.z.b1-tra-paid",
+   "properties": {
+    "id": "tpe.z.b1-tra-paid",
+    "floor_id": "tpe.f.b1",
+    "kind": "paid_area",
+    "operator": "tra",
+    "name": {
+     "zh-TW": "台鐵付費區",
+     "en": "TRA paid area"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.5164874,
+       25.0481484
+      ],
+      [
+       121.5172608,
+       25.0481484
+      ],
+      [
+       121.5172608,
+       25.047728
+      ],
+      [
+       121.5164874,
+       25.047728
+      ],
+      [
+       121.5164874,
+       25.0481484
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.z.b1-metro-paid",
+   "properties": {
+    "id": "tpe.z.b1-metro-paid",
+    "floor_id": "tpe.f.b1",
+    "kind": "paid_area",
+    "operator": "metro",
+    "name": {
+     "zh-TW": "捷運付費區",
+     "en": "MRT paid area"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.5165171,
+       25.0487736
+      ],
+      [
+       121.5172786,
+       25.0487736
+      ],
+      [
+       121.5172786,
+       25.0485041
+      ],
+      [
+       121.5165171,
+       25.0485041
+      ],
+      [
+       121.5165171,
+       25.0487736
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.z.b2-thsr",
+   "properties": {
+    "id": "tpe.z.b2-thsr",
+    "floor_id": "tpe.f.b2",
+    "kind": "paid_area",
+    "operator": "thsr",
+    "name": {
+     "zh-TW": "高鐵月台",
+     "en": "THSR platform"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.515119,
+       25.0486766
+      ],
+      [
+       121.5161304,
+       25.0486766
+      ],
+      [
+       121.5161304,
+       25.0478142
+      ],
+      [
+       121.515119,
+       25.0478142
+      ],
+      [
+       121.515119,
+       25.0486766
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.z.b2-tra",
+   "properties": {
+    "id": "tpe.z.b2-tra",
+    "floor_id": "tpe.f.b2",
+    "kind": "paid_area",
+    "operator": "tra",
+    "name": {
+     "zh-TW": "台鐵月台",
+     "en": "TRA platform"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.5162494,
+       25.0486766
+      ],
+      [
+       121.5172608,
+       25.0486766
+      ],
+      [
+       121.5172608,
+       25.0478142
+      ],
+      [
+       121.5162494,
+       25.0478142
+      ],
+      [
+       121.5162494,
+       25.0486766
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.z.b3-bl",
+   "properties": {
+    "id": "tpe.z.b3-bl",
+    "floor_id": "tpe.f.b3",
+    "kind": "paid_area",
+    "operator": "metro",
+    "name": {
+     "zh-TW": "板南線月台",
+     "en": "Bannan Line platform"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.515119,
+       25.0487844
+      ],
+      [
+       121.5172608,
+       25.0487844
+      ],
+      [
+       121.5172608,
+       25.0479759
+      ],
+      [
+       121.515119,
+       25.0479759
+      ],
+      [
+       121.515119,
+       25.0487844
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.z.b4-r",
+   "properties": {
+    "id": "tpe.z.b4-r",
+    "floor_id": "tpe.f.b4",
+    "kind": "paid_area",
+    "operator": "metro",
+    "name": {
+     "zh-TW": "淡水信義線月台",
+     "en": "Tamsui-Xinyi Line platform"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.515119,
+       25.0487844
+      ],
+      [
+       121.5172608,
+       25.0487844
+      ],
+      [
+       121.5172608,
+       25.0479759
+      ],
+      [
+       121.515119,
+       25.0479759
+      ],
+      [
+       121.515119,
+       25.0487844
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

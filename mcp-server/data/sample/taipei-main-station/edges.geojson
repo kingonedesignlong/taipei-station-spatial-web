@@ -1,0 +1,1302 @@
+{
+ "type": "FeatureCollection",
+ "name": "Edge",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "tpe.e.001",
+   "properties": {
+    "id": "tpe.e.001",
+    "floor_id": "tpe.f.1f",
+    "from": "tpe.n.m3",
+    "to": "tpe.n.m3el",
+    "length_m": 27.0,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.515476,
+      25.0469519
+     ],
+     [
+      121.5157437,
+      25.0469519
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.002",
+   "properties": {
+    "id": "tpe.e.002",
+    "floor_id": "tpe.f.1f",
+    "from": "tpe.n.m4",
+    "to": "tpe.n.m4el",
+    "length_m": 27.0,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5169038,
+      25.0469519
+     ],
+     [
+      121.5166361,
+      25.0469519
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.003",
+   "properties": {
+    "id": "tpe.e.003",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1m4el",
+    "to": "tpe.n.b1e",
+    "length_m": 44.6,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.517112,
+      25.0482185
+     ],
+     [
+      121.5166956,
+      25.0483532
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.004",
+   "properties": {
+    "id": "tpe.e.004",
+    "floor_id": "tpe.f.1f",
+    "from": "tpe.n.f1n",
+    "to": "tpe.n.f1h",
+    "length_m": 55.8,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0487736
+     ],
+     [
+      121.5161899,
+      25.0482724
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.005",
+   "properties": {
+    "id": "tpe.e.005",
+    "floor_id": "tpe.f.1f",
+    "from": "tpe.n.f1s",
+    "to": "tpe.n.f1h",
+    "length_m": 55.8,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0477711
+     ],
+     [
+      121.5161899,
+      25.0482724
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.006",
+   "properties": {
+    "id": "tpe.e.006",
+    "floor_id": "tpe.f.1f",
+    "from": "tpe.n.f1h",
+    "to": "tpe.n.f1tra",
+    "length_m": 63.6,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0482724
+     ],
+     [
+      121.5167848,
+      25.048461
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.007",
+   "properties": {
+    "id": "tpe.e.007",
+    "floor_id": "tpe.f.1f",
+    "from": "tpe.n.f1h",
+    "to": "tpe.n.f1th",
+    "length_m": 63.6,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0482724
+     ],
+     [
+      121.5155949,
+      25.048461
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.008",
+   "properties": {
+    "id": "tpe.e.008",
+    "floor_id": "tpe.f.1f",
+    "from": "tpe.n.f1h",
+    "to": "tpe.n.f1info",
+    "length_m": 24.0,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0482724
+     ],
+     [
+      121.5161899,
+      25.048488
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.009",
+   "properties": {
+    "id": "tpe.e.009",
+    "floor_id": "tpe.f.1f",
+    "from": "tpe.n.f1h",
+    "to": "tpe.n.f1esc",
+    "length_m": 31.9,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0482724
+     ],
+     [
+      121.5163981,
+      25.0480568
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.010",
+   "properties": {
+    "id": "tpe.e.010",
+    "floor_id": "tpe.f.1f",
+    "from": "tpe.n.f1h",
+    "to": "tpe.n.f1el",
+    "length_m": 31.9,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0482724
+     ],
+     [
+      121.5159817,
+      25.0480568
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.011",
+   "properties": {
+    "id": "tpe.e.011",
+    "floor_id": "tpe.f.1f",
+    "from": "tpe.n.f1h",
+    "to": "tpe.n.f1wc",
+    "length_m": 80.5,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0482724
+     ],
+     [
+      121.5169038,
+      25.047949
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.012",
+   "properties": {
+    "id": "tpe.e.012",
+    "floor_id": "tpe.f.1f",
+    "from": "tpe.n.f1h",
+    "to": "tpe.n.f1food",
+    "length_m": 64.9,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0482724
+     ],
+     [
+      121.5156544,
+      25.047949
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.013",
+   "properties": {
+    "id": "tpe.e.013",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1m3",
+    "to": "tpe.n.b1w",
+    "length_m": 42.4,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5152677,
+      25.0484071
+     ],
+     [
+      121.5156842,
+      25.0483532
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.014",
+   "properties": {
+    "id": "tpe.e.014",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1m3el",
+    "to": "tpe.n.b1w",
+    "length_m": 44.6,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5152677,
+      25.0482185
+     ],
+     [
+      121.5156842,
+      25.0483532
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.015",
+   "properties": {
+    "id": "tpe.e.015",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1w",
+    "to": "tpe.n.b1c",
+    "length_m": 51.1,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5156842,
+      25.0483532
+     ],
+     [
+      121.5161899,
+      25.0483263
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.016",
+   "properties": {
+    "id": "tpe.e.016",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1c",
+    "to": "tpe.n.b1e",
+    "length_m": 51.1,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0483263
+     ],
+     [
+      121.5166956,
+      25.0483532
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.017",
+   "properties": {
+    "id": "tpe.e.017",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1e",
+    "to": "tpe.n.b1m4",
+    "length_m": 42.4,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5166956,
+      25.0483532
+     ],
+     [
+      121.517112,
+      25.0484071
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.018",
+   "properties": {
+    "id": "tpe.e.018",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1c",
+    "to": "tpe.n.info",
+    "length_m": 27.0,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0483263
+     ],
+     [
+      121.5161899,
+      25.0485688
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.019",
+   "properties": {
+    "id": "tpe.e.019",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.info",
+    "to": "tpe.n.aed",
+    "length_m": 21.0,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0485688
+     ],
+     [
+      121.5163981,
+      25.0485688
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.020",
+   "properties": {
+    "id": "tpe.e.020",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1w",
+    "to": "tpe.n.tk",
+    "length_m": 30.6,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5156842,
+      25.0483532
+     ],
+     [
+      121.5157437,
+      25.0486227
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.021",
+   "properties": {
+    "id": "tpe.e.021",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1c",
+    "to": "tpe.n.wc",
+    "length_m": 49.7,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0483263
+     ],
+     [
+      121.5159817,
+      25.047922
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.022",
+   "properties": {
+    "id": "tpe.e.022",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1c",
+    "to": "tpe.n.awc",
+    "length_m": 45.1,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0483263
+     ],
+     [
+      121.5161601,
+      25.047922
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.023",
+   "properties": {
+    "id": "tpe.e.023",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1c",
+    "to": "tpe.n.food",
+    "length_m": 49.7,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0483263
+     ],
+     [
+      121.5163981,
+      25.047922
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.024",
+   "properties": {
+    "id": "tpe.e.024",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1c",
+    "to": "tpe.n.food2",
+    "length_m": 62.5,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0483263
+     ],
+     [
+      121.5162791,
+      25.0477711
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.025",
+   "properties": {
+    "id": "tpe.e.025",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1w",
+    "to": "tpe.n.tg",
+    "length_m": 30.0,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5156842,
+      25.0483532
+     ],
+     [
+      121.5156842,
+      25.0480837
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.026",
+   "properties": {
+    "id": "tpe.e.026",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.tg",
+    "to": "tpe.n.tin",
+    "length_m": 23.4,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5156842,
+      25.0480837
+     ],
+     [
+      121.5155354,
+      25.047922
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.027",
+   "properties": {
+    "id": "tpe.e.027",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.tin",
+    "to": "tpe.n.tesc",
+    "length_m": 22.3,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5155354,
+      25.047922
+     ],
+     [
+      121.515357,
+      25.0478034
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.028",
+   "properties": {
+    "id": "tpe.e.028",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.tin",
+    "to": "tpe.n.tel",
+    "length_m": 23.4,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5155354,
+      25.047922
+     ],
+     [
+      121.5157139,
+      25.0477873
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.029",
+   "properties": {
+    "id": "tpe.e.029",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1e",
+    "to": "tpe.n.rg",
+    "length_m": 30.0,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5166956,
+      25.0483532
+     ],
+     [
+      121.5166956,
+      25.0480837
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.030",
+   "properties": {
+    "id": "tpe.e.030",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.rg",
+    "to": "tpe.n.rin",
+    "length_m": 23.4,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5166956,
+      25.0480837
+     ],
+     [
+      121.5168443,
+      25.047922
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.031",
+   "properties": {
+    "id": "tpe.e.031",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.rin",
+    "to": "tpe.n.resc",
+    "length_m": 22.3,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5168443,
+      25.047922
+     ],
+     [
+      121.5170228,
+      25.0478034
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.032",
+   "properties": {
+    "id": "tpe.e.032",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.rin",
+    "to": "tpe.n.rel",
+    "length_m": 23.4,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5168443,
+      25.047922
+     ],
+     [
+      121.5166658,
+      25.0477873
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.033",
+   "properties": {
+    "id": "tpe.e.033",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1c",
+    "to": "tpe.n.b1esc",
+    "length_m": 23.4,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0483263
+     ],
+     [
+      121.5163684,
+      25.0481915
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.034",
+   "properties": {
+    "id": "tpe.e.034",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1c",
+    "to": "tpe.n.b1el",
+    "length_m": 23.4,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5161899,
+      25.0483263
+     ],
+     [
+      121.5160114,
+      25.0481915
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.035",
+   "properties": {
+    "id": "tpe.e.035",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.b1e",
+    "to": "tpe.n.mg",
+    "length_m": 16.8,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5166956,
+      25.0483532
+     ],
+     [
+      121.5166956,
+      25.0485041
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.036",
+   "properties": {
+    "id": "tpe.e.036",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.mg",
+    "to": "tpe.n.min",
+    "length_m": 27.7,
+    "oneway": false,
+    "paid_area": false,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5166956,
+      25.0485041
+     ],
+     [
+      121.5169633,
+      25.048558
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.037",
+   "properties": {
+    "id": "tpe.e.037",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.min",
+    "to": "tpe.n.mesc",
+    "length_m": 23.7,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5169633,
+      25.048558
+     ],
+     [
+      121.516761,
+      25.0486658
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.038",
+   "properties": {
+    "id": "tpe.e.038",
+    "floor_id": "tpe.f.b1",
+    "from": "tpe.n.min",
+    "to": "tpe.n.mel",
+    "length_m": 20.6,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5169633,
+      25.048558
+     ],
+     [
+      121.5171299,
+      25.0486658
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.039",
+   "properties": {
+    "id": "tpe.e.039",
+    "floor_id": "tpe.f.b3",
+    "from": "tpe.n.blesc",
+    "to": "tpe.n.blp",
+    "length_m": 86.5,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.515476,
+      25.0485688
+     ],
+     [
+      121.5161899,
+      25.0481376
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.040",
+   "properties": {
+    "id": "tpe.e.040",
+    "floor_id": "tpe.f.b3",
+    "from": "tpe.n.blel",
+    "to": "tpe.n.blp",
+    "length_m": 41.6,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5158924,
+      25.0483963
+     ],
+     [
+      121.5161899,
+      25.0481376
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.041",
+   "properties": {
+    "id": "tpe.e.041",
+    "floor_id": "tpe.f.b3",
+    "from": "tpe.n.bldnesc",
+    "to": "tpe.n.blp",
+    "length_m": 63.8,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5166063,
+      25.0485688
+     ],
+     [
+      121.5161899,
+      25.0481376
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.042",
+   "properties": {
+    "id": "tpe.e.042",
+    "floor_id": "tpe.f.b3",
+    "from": "tpe.n.bldnel",
+    "to": "tpe.n.blp",
+    "length_m": 83.1,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5169633,
+      25.0483963
+     ],
+     [
+      121.5161899,
+      25.0481376
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.043",
+   "properties": {
+    "id": "tpe.e.043",
+    "floor_id": "tpe.f.b4",
+    "from": "tpe.n.rdesc",
+    "to": "tpe.n.rdp",
+    "length_m": 63.8,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5166063,
+      25.0485688
+     ],
+     [
+      121.5161899,
+      25.0481376
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.044",
+   "properties": {
+    "id": "tpe.e.044",
+    "floor_id": "tpe.f.b4",
+    "from": "tpe.n.rdel",
+    "to": "tpe.n.rdp",
+    "length_m": 83.1,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5169633,
+      25.0483963
+     ],
+     [
+      121.5161899,
+      25.0481376
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.045",
+   "properties": {
+    "id": "tpe.e.045",
+    "floor_id": "tpe.f.b2",
+    "from": "tpe.n.pte",
+    "to": "tpe.n.tp",
+    "length_m": 51.0,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.515357,
+      25.0485419
+     ],
+     [
+      121.5155949,
+      25.0481376
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.046",
+   "properties": {
+    "id": "tpe.e.046",
+    "floor_id": "tpe.f.b2",
+    "from": "tpe.n.ptl",
+    "to": "tpe.n.tp",
+    "length_m": 47.4,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5157437,
+      25.0485419
+     ],
+     [
+      121.5155949,
+      25.0481376
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.047",
+   "properties": {
+    "id": "tpe.e.047",
+    "floor_id": "tpe.f.b2",
+    "from": "tpe.n.pre",
+    "to": "tpe.n.rp",
+    "length_m": 51.0,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5170228,
+      25.0485419
+     ],
+     [
+      121.5167848,
+      25.0481376
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.e.048",
+   "properties": {
+    "id": "tpe.e.048",
+    "floor_id": "tpe.f.b2",
+    "from": "tpe.n.prl",
+    "to": "tpe.n.rp",
+    "length_m": 47.4,
+    "oneway": false,
+    "paid_area": true,
+    "accessible": true
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      121.5166361,
+      25.0485419
+     ],
+     [
+      121.5167848,
+      25.0481376
+     ]
+    ]
+   }
+  }
+ ]
+}
