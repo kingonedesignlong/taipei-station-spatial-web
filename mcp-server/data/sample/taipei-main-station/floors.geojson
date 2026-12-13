@@ -1,0 +1,216 @@
+{
+ "type": "FeatureCollection",
+ "name": "Floor",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "tpe.f.1f",
+   "properties": {
+    "id": "tpe.f.1f",
+    "label": "1F",
+    "ordinal": 0,
+    "name": {
+     "zh-TW": "1F 大廳",
+     "en": "1F Main Hall",
+     "ja": "1F コンコース"
+    },
+    "source": "示意資料：依 mockup/index.html 自行繪製，非官方平面圖（2026-12-13）"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.515119,
+       25.0488922
+      ],
+      [
+       121.5172608,
+       25.0488922
+      ],
+      [
+       121.5172608,
+       25.0467363
+      ],
+      [
+       121.515119,
+       25.0467363
+      ],
+      [
+       121.515119,
+       25.0488922
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.f.b1",
+   "properties": {
+    "id": "tpe.f.b1",
+    "label": "B1",
+    "ordinal": -1,
+    "name": {
+     "zh-TW": "B1 轉乘層",
+     "en": "B1 Transfer Level",
+     "ja": "B1 乗換フロア"
+    },
+    "source": "示意資料：依 mockup/index.html 自行繪製，非官方平面圖（2026-12-13）"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.5150892,
+       25.0487844
+      ],
+      [
+       121.5172905,
+       25.0487844
+      ],
+      [
+       121.5172905,
+       25.0477064
+      ],
+      [
+       121.5150892,
+       25.0477064
+      ],
+      [
+       121.5150892,
+       25.0487844
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.f.b2",
+   "properties": {
+    "id": "tpe.f.b2",
+    "label": "B2",
+    "ordinal": -2,
+    "name": {
+     "zh-TW": "台鐵、高鐵月台層",
+     "en": "TRA & THSR Platforms",
+     "ja": "台鉄・高鉄ホーム階"
+    },
+    "source": "示意資料：依 mockup/index.html 自行繪製，非官方平面圖（2026-12-13）"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.515119,
+       25.0486766
+      ],
+      [
+       121.5172608,
+       25.0486766
+      ],
+      [
+       121.5172608,
+       25.0478142
+      ],
+      [
+       121.515119,
+       25.0478142
+      ],
+      [
+       121.515119,
+       25.0486766
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.f.b3",
+   "properties": {
+    "id": "tpe.f.b3",
+    "label": "B3",
+    "ordinal": -3,
+    "name": {
+     "zh-TW": "板南線月台",
+     "en": "Bannan Line Platform",
+     "ja": "板南線ホーム"
+    },
+    "source": "示意資料：依 mockup/index.html 自行繪製，非官方平面圖（2026-12-13）"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.515119,
+       25.0487844
+      ],
+      [
+       121.5172608,
+       25.0487844
+      ],
+      [
+       121.5172608,
+       25.0479759
+      ],
+      [
+       121.515119,
+       25.0479759
+      ],
+      [
+       121.515119,
+       25.0487844
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.f.b4",
+   "properties": {
+    "id": "tpe.f.b4",
+    "label": "B4",
+    "ordinal": -4,
+    "name": {
+     "zh-TW": "淡水信義線月台",
+     "en": "Tamsui-Xinyi Line Platform",
+     "ja": "淡水信義線ホーム"
+    },
+    "source": "示意資料：依 mockup/index.html 自行繪製，非官方平面圖（2026-12-13）"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.515119,
+       25.0487844
+      ],
+      [
+       121.5172608,
+       25.0487844
+      ],
+      [
+       121.5172608,
+       25.0479759
+      ],
+      [
+       121.515119,
+       25.0479759
+      ],
+      [
+       121.515119,
+       25.0487844
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "venue_id": "taipei-main-station",
+ "name": {
+  "zh-TW": "台北車站",
+  "en": "Taipei Main Station",
+  "ja": "台北駅"
+ },
+ "data_version": "sample-2026-12-13.1",
+ "data_status": "sample_schematic",
+ "coverage": {
+  "zh-TW": "主站體 1F、B1、台鐵與高鐵月台層、捷運 M3/M4 出口、板南線與淡水信義線月台（示意資料）",
+  "en": "Main building 1F, B1, TRA & THSR platforms, MRT exits M3/M4, Bannan and Tamsui-Xinyi Line platforms (sample data)",
+  "ja": "駅舎 1F・B1、台鉄・高鉄ホーム、MRT M3/M4 出口、板南線・淡水信義線ホーム（サンプルデータ）"
+ },
+ "origin": {
+  "lon": 121.515,
+  "lat": 25.049,
+  "note": "示意原點，非測量值"
+ },
+ "source": "示意資料：依 mockup/index.html 自行繪製，非官方平面圖（2026-12-13）"
+}

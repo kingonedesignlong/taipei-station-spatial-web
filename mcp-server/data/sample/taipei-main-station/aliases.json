@@ -1,0 +1,765 @@
+{
+ "aliases": [
+  {
+   "place_id": "tpe.poi.exit-m3",
+   "lang": "zh-TW",
+   "alias": "M3",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m3",
+   "lang": "zh-TW",
+   "alias": "M3出口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m3",
+   "lang": "zh-TW",
+   "alias": "M3 出口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m3",
+   "lang": "zh-TW",
+   "alias": "捷運M3出口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m3",
+   "lang": "en",
+   "alias": "Exit M3",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m3",
+   "lang": "en",
+   "alias": "M3 Exit",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m3",
+   "lang": "ja",
+   "alias": "M3出口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m4",
+   "lang": "zh-TW",
+   "alias": "M4",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m4",
+   "lang": "zh-TW",
+   "alias": "M4出口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m4",
+   "lang": "zh-TW",
+   "alias": "M4 出口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m4",
+   "lang": "en",
+   "alias": "Exit M4",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m4",
+   "lang": "en",
+   "alias": "M4 Exit",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-m4",
+   "lang": "ja",
+   "alias": "M4出口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-1f-north",
+   "lang": "zh-TW",
+   "alias": "北門",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-1f-north",
+   "lang": "zh-TW",
+   "alias": "北側出口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-1f-north",
+   "lang": "zh-TW",
+   "alias": "北一門",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-1f-north",
+   "lang": "en",
+   "alias": "North Exit",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-1f-south",
+   "lang": "zh-TW",
+   "alias": "南門",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-1f-south",
+   "lang": "zh-TW",
+   "alias": "南側出口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-1f-south",
+   "lang": "zh-TW",
+   "alias": "南一門",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.exit-1f-south",
+   "lang": "en",
+   "alias": "South Exit",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-ticket-1f",
+   "lang": "zh-TW",
+   "alias": "台鐵售票",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-ticket-1f",
+   "lang": "zh-TW",
+   "alias": "臺鐵售票處",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-ticket-1f",
+   "lang": "zh-TW",
+   "alias": "台鐵票口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-ticket-1f",
+   "lang": "en",
+   "alias": "TRA tickets",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-ticket-1f",
+   "lang": "en",
+   "alias": "Taiwan Railway ticket office",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-ticket-1f",
+   "lang": "ja",
+   "alias": "台鉄切符売場",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.info-1f",
+   "lang": "zh-TW",
+   "alias": "大廳服務台",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.info-1f",
+   "lang": "zh-TW",
+   "alias": "旅客服務中心",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.info-1f",
+   "lang": "en",
+   "alias": "Information",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.info-1f",
+   "lang": "en",
+   "alias": "Info desk",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.info-1f",
+   "lang": "ja",
+   "alias": "インフォメーション",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-gate",
+   "lang": "zh-TW",
+   "alias": "高鐵閘門",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-gate",
+   "lang": "zh-TW",
+   "alias": "高鐵進站",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-gate",
+   "lang": "zh-TW",
+   "alias": "高鐵剪票口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-gate",
+   "lang": "zh-TW",
+   "alias": "高鐵驗票口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-gate",
+   "lang": "en",
+   "alias": "THSR gate",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-gate",
+   "lang": "en",
+   "alias": "High Speed Rail gate",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-gate",
+   "lang": "ja",
+   "alias": "台湾高鉄の改札",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-gate",
+   "lang": "ja",
+   "alias": "高鉄改札",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-gate",
+   "lang": "ja",
+   "alias": "新幹線改札",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-gate",
+   "lang": "zh-TW",
+   "alias": "台鐵閘門",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-gate",
+   "lang": "zh-TW",
+   "alias": "台鐵進站",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-gate",
+   "lang": "zh-TW",
+   "alias": "臺鐵閘門",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-gate",
+   "lang": "en",
+   "alias": "TRA gate",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-gate",
+   "lang": "en",
+   "alias": "Taiwan Railway gate",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-gate",
+   "lang": "ja",
+   "alias": "台鉄の改札",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-gate",
+   "lang": "zh-TW",
+   "alias": "捷運閘門",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-gate",
+   "lang": "zh-TW",
+   "alias": "捷運進站",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-gate",
+   "lang": "zh-TW",
+   "alias": "捷運入口",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-gate",
+   "lang": "en",
+   "alias": "MRT gate",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-gate",
+   "lang": "en",
+   "alias": "Metro gate",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-gate",
+   "lang": "ja",
+   "alias": "MRTの改札",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-platform",
+   "lang": "zh-TW",
+   "alias": "高鐵",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-platform",
+   "lang": "zh-TW",
+   "alias": "高鐵月台",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-platform",
+   "lang": "zh-TW",
+   "alias": "台灣高鐵月台",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-platform",
+   "lang": "en",
+   "alias": "THSR platform",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-platform",
+   "lang": "en",
+   "alias": "High Speed Rail platform",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-platform",
+   "lang": "en",
+   "alias": "HSR",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-platform",
+   "lang": "ja",
+   "alias": "新幹線ホーム",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-platform",
+   "lang": "ja",
+   "alias": "高鉄ホーム",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.thsr-platform",
+   "lang": "ja",
+   "alias": "台湾高鉄",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-platform",
+   "lang": "zh-TW",
+   "alias": "台鐵",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-platform",
+   "lang": "zh-TW",
+   "alias": "台鐵月台",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-platform",
+   "lang": "zh-TW",
+   "alias": "臺鐵月台",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-platform",
+   "lang": "zh-TW",
+   "alias": "火車月台",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-platform",
+   "lang": "en",
+   "alias": "TRA platform",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-platform",
+   "lang": "en",
+   "alias": "Taiwan Railway platform",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-platform",
+   "lang": "en",
+   "alias": "train platform",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-platform",
+   "lang": "ja",
+   "alias": "台鉄ホーム",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.tra-platform",
+   "lang": "ja",
+   "alias": "台鉄",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-bl-platform",
+   "lang": "zh-TW",
+   "alias": "板南線",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-bl-platform",
+   "lang": "zh-TW",
+   "alias": "藍線",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-bl-platform",
+   "lang": "zh-TW",
+   "alias": "藍線月台",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-bl-platform",
+   "lang": "zh-TW",
+   "alias": "BL",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-bl-platform",
+   "lang": "en",
+   "alias": "Bannan Line",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-bl-platform",
+   "lang": "en",
+   "alias": "Blue Line",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-bl-platform",
+   "lang": "ja",
+   "alias": "板南線",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-bl-platform",
+   "lang": "ja",
+   "alias": "ブルーライン",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-r-platform",
+   "lang": "zh-TW",
+   "alias": "淡水信義線",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-r-platform",
+   "lang": "zh-TW",
+   "alias": "紅線",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-r-platform",
+   "lang": "zh-TW",
+   "alias": "紅線月台",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-r-platform",
+   "lang": "zh-TW",
+   "alias": "R",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-r-platform",
+   "lang": "en",
+   "alias": "Tamsui-Xinyi Line",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-r-platform",
+   "lang": "en",
+   "alias": "Red Line",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-r-platform",
+   "lang": "ja",
+   "alias": "淡水信義線",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.metro-r-platform",
+   "lang": "ja",
+   "alias": "レッドライン",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.food-b1-01",
+   "lang": "zh-TW",
+   "alias": "便當",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.food-b1-01",
+   "lang": "zh-TW",
+   "alias": "便當店",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.food-b1-01",
+   "lang": "en",
+   "alias": "bento",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.food-b1-02",
+   "lang": "zh-TW",
+   "alias": "咖啡",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.food-b1-02",
+   "lang": "zh-TW",
+   "alias": "咖啡店",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.food-b1-02",
+   "lang": "en",
+   "alias": "coffee",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.food-b1-02",
+   "lang": "en",
+   "alias": "cafe",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.food-1f-01",
+   "lang": "zh-TW",
+   "alias": "麵包",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.food-1f-01",
+   "lang": "zh-TW",
+   "alias": "麵包店",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.food-1f-01",
+   "lang": "en",
+   "alias": "bakery",
+   "source": "sample"
+  },
+  {
+   "place_id": "tpe.poi.food-1f-01",
+   "lang": "en",
+   "alias": "bread",
+   "source": "sample"
+  }
+ ],
+ "groups": [
+  {
+   "id": "tpe.g.toilets",
+   "name": {
+    "zh-TW": "廁所",
+    "en": "Toilets",
+    "ja": "トイレ"
+   },
+   "aliases": {
+    "zh-TW": [
+     "廁所",
+     "洗手間",
+     "化妝室"
+    ],
+    "en": [
+     "toilet",
+     "toilets",
+     "restroom",
+     "WC"
+    ],
+    "ja": [
+     "トイレ",
+     "お手洗い"
+    ]
+   },
+   "members": [
+    "tpe.poi.toilet-1f",
+    "tpe.poi.toilet-b1",
+    "tpe.poi.accessible-toilet-b1"
+   ]
+  },
+  {
+   "id": "tpe.g.thsr-ticket",
+   "name": {
+    "zh-TW": "高鐵售票處",
+    "en": "THSR Ticket Offices",
+    "ja": "台湾高鉄切符売り場"
+   },
+   "aliases": {
+    "zh-TW": [
+     "高鐵售票處",
+     "高鐵售票",
+     "高鐵買票"
+    ],
+    "en": [
+     "THSR ticket office",
+     "THSR tickets"
+    ],
+    "ja": [
+     "高鉄切符売り場"
+    ]
+   },
+   "members": [
+    "tpe.poi.thsr-ticket-1f",
+    "tpe.poi.thsr-ticket-b1"
+   ]
+  },
+  {
+   "id": "tpe.g.info",
+   "name": {
+    "zh-TW": "服務台",
+    "en": "Information Desks",
+    "ja": "案内所"
+   },
+   "aliases": {
+    "zh-TW": [
+     "服務台",
+     "詢問處"
+    ],
+    "en": [
+     "information desk"
+    ],
+    "ja": [
+     "案内所"
+    ]
+   },
+   "members": [
+    "tpe.poi.info-1f",
+    "tpe.poi.info-b1"
+   ]
+  },
+  {
+   "id": "tpe.g.metro-platforms",
+   "name": {
+    "zh-TW": "捷運月台",
+    "en": "MRT Platforms",
+    "ja": "MRTホーム"
+   },
+   "aliases": {
+    "zh-TW": [
+     "捷運",
+     "捷運月台"
+    ],
+    "en": [
+     "MRT",
+     "metro",
+     "MRT platform"
+    ],
+    "ja": [
+     "MRT",
+     "地下鉄"
+    ]
+   },
+   "members": [
+    "tpe.poi.metro-bl-platform",
+    "tpe.poi.metro-r-platform"
+   ]
+  }
+ ],
+ "out_of_coverage": [
+  {
+   "area": {
+    "zh-TW": "台北地下街",
+    "en": "Taipei City Mall (underground)",
+    "ja": "台北地下街"
+   },
+   "terms": [
+    "台北地下街",
+    "地下街",
+    "Taipei City Mall",
+    "underground mall"
+   ],
+   "patterns": [
+    "^y\\d{1,2}$",
+    "^z\\d{1,2}$",
+    "^k\\d{1,2}$"
+   ]
+  },
+  {
+   "area": {
+    "zh-TW": "京站",
+    "en": "Q Square",
+    "ja": "京站"
+   },
+   "terms": [
+    "京站",
+    "京站時尚廣場",
+    "Q Square"
+   ],
+   "patterns": []
+  },
+  {
+   "area": {
+    "zh-TW": "台北轉運站",
+    "en": "Taipei Bus Station",
+    "ja": "台北バスターミナル"
+   },
+   "terms": [
+    "轉運站",
+    "台北轉運站",
+    "國光客運",
+    "bus station",
+    "Taipei Bus Station"
+   ],
+   "patterns": []
+  },
+  {
+   "area": {
+    "zh-TW": "2F 美食街",
+    "en": "2F food court",
+    "ja": "2F フードコート"
+   },
+   "terms": [
+    "美食街",
+    "2F美食街",
+    "二樓美食街",
+    "微風台北車站",
+    "food court",
+    "Breeze Taipei Station"
+   ],
+   "patterns": []
+  }
+ ]
+}

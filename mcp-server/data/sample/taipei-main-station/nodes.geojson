@@ -1,0 +1,1238 @@
+{
+ "type": "FeatureCollection",
+ "name": "Node",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "tpe.n.m3",
+   "properties": {
+    "id": "tpe.n.m3",
+    "floor_id": "tpe.f.1f",
+    "kind": "door",
+    "zone_id": "tpe.z.1f-m-exits",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "捷運 M3 出口",
+     "en": "MRT Exit M3"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.515476,
+     25.0469519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.m3el",
+   "properties": {
+    "id": "tpe.n.m3el",
+    "floor_id": "tpe.f.1f",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.1f-m-exits",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "M3 出口電梯",
+     "en": "Exit M3 elevator"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5157437,
+     25.0469519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.m4",
+   "properties": {
+    "id": "tpe.n.m4",
+    "floor_id": "tpe.f.1f",
+    "kind": "door",
+    "zone_id": "tpe.z.1f-m-exits",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "捷運 M4 出口",
+     "en": "MRT Exit M4"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5169038,
+     25.0469519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.m4el",
+   "properties": {
+    "id": "tpe.n.m4el",
+    "floor_id": "tpe.f.1f",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.1f-m-exits",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "M4 出口電梯",
+     "en": "Exit M4 elevator"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5166361,
+     25.0469519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.f1n",
+   "properties": {
+    "id": "tpe.n.f1n",
+    "floor_id": "tpe.f.1f",
+    "kind": "door",
+    "zone_id": "tpe.z.1f-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "北側出入口",
+     "en": "North Entrance"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0487736
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.f1s",
+   "properties": {
+    "id": "tpe.n.f1s",
+    "floor_id": "tpe.f.1f",
+    "kind": "door",
+    "zone_id": "tpe.z.1f-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "南側出入口",
+     "en": "South Entrance"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0477711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.f1h",
+   "properties": {
+    "id": "tpe.n.f1h",
+    "floor_id": "tpe.f.1f",
+    "kind": "junction",
+    "zone_id": "tpe.z.1f-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "1F 大廳中央",
+     "en": "center of the 1F hall"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0482724
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.f1tra",
+   "properties": {
+    "id": "tpe.n.f1tra",
+    "floor_id": "tpe.f.1f",
+    "kind": "junction",
+    "zone_id": "tpe.z.1f-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "台鐵售票處",
+     "en": "TRA Ticket Office"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5167848,
+     25.048461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.f1th",
+   "properties": {
+    "id": "tpe.n.f1th",
+    "floor_id": "tpe.f.1f",
+    "kind": "junction",
+    "zone_id": "tpe.z.1f-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "高鐵售票處（1F）",
+     "en": "THSR Ticket Office (1F)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5155949,
+     25.048461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.f1info",
+   "properties": {
+    "id": "tpe.n.f1info",
+    "floor_id": "tpe.f.1f",
+    "kind": "junction",
+    "zone_id": "tpe.z.1f-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "1F 服務台",
+     "en": "1F Information Desk"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.048488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.f1esc",
+   "properties": {
+    "id": "tpe.n.f1esc",
+    "floor_id": "tpe.f.1f",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.1f-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "往 B1 電扶梯",
+     "en": "escalator to B1"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5163981,
+     25.0480568
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.f1el",
+   "properties": {
+    "id": "tpe.n.f1el",
+    "floor_id": "tpe.f.1f",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.1f-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "往 B1 電梯",
+     "en": "elevator to B1"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5159817,
+     25.0480568
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.f1wc",
+   "properties": {
+    "id": "tpe.n.f1wc",
+    "floor_id": "tpe.f.1f",
+    "kind": "junction",
+    "zone_id": "tpe.z.1f-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "1F 廁所",
+     "en": "1F Toilets"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5169038,
+     25.047949
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.f1food",
+   "properties": {
+    "id": "tpe.n.f1food",
+    "floor_id": "tpe.f.1f",
+    "kind": "junction",
+    "zone_id": "tpe.z.1f-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "（示意）1F 麵包店",
+     "en": "(sample) 1F Bakery"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5156544,
+     25.047949
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.b1m3",
+   "properties": {
+    "id": "tpe.n.b1m3",
+    "floor_id": "tpe.f.b1",
+    "kind": "door",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "M3 地下通道口",
+     "en": "Exit M3 underground passage"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5152677,
+     25.0484071
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.b1m3el",
+   "properties": {
+    "id": "tpe.n.b1m3el",
+    "floor_id": "tpe.f.b1",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "M3 電梯（B1）",
+     "en": "Exit M3 elevator (B1)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5152677,
+     25.0482185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.b1m4",
+   "properties": {
+    "id": "tpe.n.b1m4",
+    "floor_id": "tpe.f.b1",
+    "kind": "door",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "M4 地下通道口",
+     "en": "Exit M4 underground passage"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.517112,
+     25.0484071
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.b1m4el",
+   "properties": {
+    "id": "tpe.n.b1m4el",
+    "floor_id": "tpe.f.b1",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "M4 電梯（B1）",
+     "en": "Exit M4 elevator (B1)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.517112,
+     25.0482185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.b1w",
+   "properties": {
+    "id": "tpe.n.b1w",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "B1 西側通道",
+     "en": "B1 west corridor"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5156842,
+     25.0483532
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.b1c",
+   "properties": {
+    "id": "tpe.n.b1c",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "B1 轉乘大廳",
+     "en": "B1 transfer hall"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0483263
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.b1e",
+   "properties": {
+    "id": "tpe.n.b1e",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "B1 東側通道",
+     "en": "B1 east corridor"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5166956,
+     25.0483532
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.info",
+   "properties": {
+    "id": "tpe.n.info",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "B1 服務台",
+     "en": "B1 Information Desk"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0485688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.aed",
+   "properties": {
+    "id": "tpe.n.aed",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "B1 AED",
+     "en": "B1 AED"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5163981,
+     25.0485688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.wc",
+   "properties": {
+    "id": "tpe.n.wc",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "B1 廁所",
+     "en": "B1 Toilets"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5159817,
+     25.047922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.awc",
+   "properties": {
+    "id": "tpe.n.awc",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "B1 無障礙廁所",
+     "en": "B1 Accessible Toilet"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161601,
+     25.047922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.food",
+   "properties": {
+    "id": "tpe.n.food",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "（示意）B1 便當店",
+     "en": "(sample) B1 Bento Shop"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5163981,
+     25.047922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.food2",
+   "properties": {
+    "id": "tpe.n.food2",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "（示意）B1 咖啡店",
+     "en": "(sample) B1 Coffee Shop"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5162791,
+     25.0477711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.tk",
+   "properties": {
+    "id": "tpe.n.tk",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "高鐵售票處（B1）",
+     "en": "THSR Ticket Office (B1)"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5157437,
+     25.0486227
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.tg",
+   "properties": {
+    "id": "tpe.n.tg",
+    "floor_id": "tpe.f.b1",
+    "kind": "gate",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "高鐵驗票閘門",
+     "en": "THSR ticket gates"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5156842,
+     25.0480837
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.tin",
+   "properties": {
+    "id": "tpe.n.tin",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-thsr-paid",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "高鐵閘門內",
+     "en": "inside the THSR gates"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5155354,
+     25.047922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.tesc",
+   "properties": {
+    "id": "tpe.n.tesc",
+    "floor_id": "tpe.f.b1",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b1-thsr-paid",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "往高鐵月台電扶梯",
+     "en": "escalator to THSR platform"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.515357,
+     25.0478034
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.tel",
+   "properties": {
+    "id": "tpe.n.tel",
+    "floor_id": "tpe.f.b1",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b1-thsr-paid",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "往高鐵月台電梯",
+     "en": "elevator to THSR platform"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5157139,
+     25.0477873
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.rg",
+   "properties": {
+    "id": "tpe.n.rg",
+    "floor_id": "tpe.f.b1",
+    "kind": "gate",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "台鐵驗票閘門",
+     "en": "TRA ticket gates"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5166956,
+     25.0480837
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.rin",
+   "properties": {
+    "id": "tpe.n.rin",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-tra-paid",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "台鐵閘門內",
+     "en": "inside the TRA gates"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5168443,
+     25.047922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.resc",
+   "properties": {
+    "id": "tpe.n.resc",
+    "floor_id": "tpe.f.b1",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b1-tra-paid",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "往台鐵月台電扶梯",
+     "en": "escalator to TRA platform"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5170228,
+     25.0478034
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.rel",
+   "properties": {
+    "id": "tpe.n.rel",
+    "floor_id": "tpe.f.b1",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b1-tra-paid",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "往台鐵月台電梯",
+     "en": "elevator to TRA platform"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5166658,
+     25.0477873
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.b1esc",
+   "properties": {
+    "id": "tpe.n.b1esc",
+    "floor_id": "tpe.f.b1",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "往 1F 電扶梯",
+     "en": "escalator to 1F"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5163684,
+     25.0481915
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.b1el",
+   "properties": {
+    "id": "tpe.n.b1el",
+    "floor_id": "tpe.f.b1",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "往 1F 電梯",
+     "en": "elevator to 1F"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5160114,
+     25.0481915
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.mg",
+   "properties": {
+    "id": "tpe.n.mg",
+    "floor_id": "tpe.f.b1",
+    "kind": "gate",
+    "zone_id": "tpe.z.b1-hall",
+    "paid_area": false,
+    "name": {
+     "zh-TW": "捷運驗票閘門",
+     "en": "MRT fare gates"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5166956,
+     25.0485041
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.min",
+   "properties": {
+    "id": "tpe.n.min",
+    "floor_id": "tpe.f.b1",
+    "kind": "junction",
+    "zone_id": "tpe.z.b1-metro-paid",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "捷運閘門內",
+     "en": "inside the MRT gates"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5169633,
+     25.048558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.mesc",
+   "properties": {
+    "id": "tpe.n.mesc",
+    "floor_id": "tpe.f.b1",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b1-metro-paid",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "往捷運月台電扶梯",
+     "en": "escalator to MRT platforms"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.516761,
+     25.0486658
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.mel",
+   "properties": {
+    "id": "tpe.n.mel",
+    "floor_id": "tpe.f.b1",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b1-metro-paid",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "往捷運月台電梯",
+     "en": "elevator to MRT platforms"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5171299,
+     25.0486658
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.pte",
+   "properties": {
+    "id": "tpe.n.pte",
+    "floor_id": "tpe.f.b2",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b2-thsr",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "高鐵月台電扶梯口",
+     "en": "THSR platform escalator"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.515357,
+     25.0485419
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.ptl",
+   "properties": {
+    "id": "tpe.n.ptl",
+    "floor_id": "tpe.f.b2",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b2-thsr",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "高鐵月台電梯口",
+     "en": "THSR platform elevator"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5157437,
+     25.0485419
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.tp",
+   "properties": {
+    "id": "tpe.n.tp",
+    "floor_id": "tpe.f.b2",
+    "kind": "junction",
+    "zone_id": "tpe.z.b2-thsr",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "高鐵月台",
+     "en": "THSR platform"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5155949,
+     25.0481376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.pre",
+   "properties": {
+    "id": "tpe.n.pre",
+    "floor_id": "tpe.f.b2",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b2-tra",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "台鐵月台電扶梯口",
+     "en": "TRA platform escalator"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5170228,
+     25.0485419
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.prl",
+   "properties": {
+    "id": "tpe.n.prl",
+    "floor_id": "tpe.f.b2",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b2-tra",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "台鐵月台電梯口",
+     "en": "TRA platform elevator"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5166361,
+     25.0485419
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.rp",
+   "properties": {
+    "id": "tpe.n.rp",
+    "floor_id": "tpe.f.b2",
+    "kind": "junction",
+    "zone_id": "tpe.z.b2-tra",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "台鐵月台",
+     "en": "TRA platform"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5167848,
+     25.0481376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.blesc",
+   "properties": {
+    "id": "tpe.n.blesc",
+    "floor_id": "tpe.f.b3",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b3-bl",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "板南線電扶梯口",
+     "en": "Bannan Line escalator"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.515476,
+     25.0485688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.blel",
+   "properties": {
+    "id": "tpe.n.blel",
+    "floor_id": "tpe.f.b3",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b3-bl",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "板南線電梯口",
+     "en": "Bannan Line elevator"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5158924,
+     25.0483963
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.bldnesc",
+   "properties": {
+    "id": "tpe.n.bldnesc",
+    "floor_id": "tpe.f.b3",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b3-bl",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "往淡水信義線電扶梯",
+     "en": "escalator to Tamsui-Xinyi Line"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5166063,
+     25.0485688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.bldnel",
+   "properties": {
+    "id": "tpe.n.bldnel",
+    "floor_id": "tpe.f.b3",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b3-bl",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "往淡水信義線電梯",
+     "en": "elevator to Tamsui-Xinyi Line"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5169633,
+     25.0483963
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.blp",
+   "properties": {
+    "id": "tpe.n.blp",
+    "floor_id": "tpe.f.b3",
+    "kind": "junction",
+    "zone_id": "tpe.z.b3-bl",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "板南線月台",
+     "en": "Bannan Line platform"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0481376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.rdesc",
+   "properties": {
+    "id": "tpe.n.rdesc",
+    "floor_id": "tpe.f.b4",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b4-r",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "淡水信義線電扶梯口",
+     "en": "Tamsui-Xinyi Line escalator"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5166063,
+     25.0485688
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.rdel",
+   "properties": {
+    "id": "tpe.n.rdel",
+    "floor_id": "tpe.f.b4",
+    "kind": "connector_stop",
+    "zone_id": "tpe.z.b4-r",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "淡水信義線電梯口",
+     "en": "Tamsui-Xinyi Line elevator"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5169633,
+     25.0483963
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.n.rdp",
+   "properties": {
+    "id": "tpe.n.rdp",
+    "floor_id": "tpe.f.b4",
+    "kind": "junction",
+    "zone_id": "tpe.z.b4-r",
+    "paid_area": true,
+    "name": {
+     "zh-TW": "淡水信義線月台",
+     "en": "Tamsui-Xinyi Line platform"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.5161899,
+     25.0481376
+    ]
+   }
+  }
+ ]
+}

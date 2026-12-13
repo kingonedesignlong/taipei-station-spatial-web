@@ -1,0 +1,272 @@
+{
+ "type": "FeatureCollection",
+ "name": "Connector",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "tpe.c.stairs-m3",
+   "properties": {
+    "id": "tpe.c.stairs-m3",
+    "kind": "stairs",
+    "stops": [
+     "tpe.n.m3",
+     "tpe.n.b1m3"
+    ],
+    "direction": "both",
+    "accessible": false,
+    "name": {
+     "zh-TW": "M3 出口樓梯",
+     "en": "Exit M3 stairs"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.elev-m3",
+   "properties": {
+    "id": "tpe.c.elev-m3",
+    "kind": "elevator",
+    "stops": [
+     "tpe.n.m3el",
+     "tpe.n.b1m3el"
+    ],
+    "direction": "both",
+    "accessible": true,
+    "name": {
+     "zh-TW": "M3 出口電梯",
+     "en": "Exit M3 elevator"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.stairs-m4",
+   "properties": {
+    "id": "tpe.c.stairs-m4",
+    "kind": "stairs",
+    "stops": [
+     "tpe.n.m4",
+     "tpe.n.b1m4"
+    ],
+    "direction": "both",
+    "accessible": false,
+    "name": {
+     "zh-TW": "M4 出口樓梯",
+     "en": "Exit M4 stairs"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.elev-m4",
+   "properties": {
+    "id": "tpe.c.elev-m4",
+    "kind": "elevator",
+    "stops": [
+     "tpe.n.m4el",
+     "tpe.n.b1m4el"
+    ],
+    "direction": "both",
+    "accessible": true,
+    "name": {
+     "zh-TW": "M4 出口電梯",
+     "en": "Exit M4 elevator"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.esc-hall",
+   "properties": {
+    "id": "tpe.c.esc-hall",
+    "kind": "escalator",
+    "stops": [
+     "tpe.n.f1esc",
+     "tpe.n.b1esc"
+    ],
+    "direction": "both",
+    "accessible": false,
+    "name": {
+     "zh-TW": "大廳電扶梯（1F–B1）",
+     "en": "Hall escalator (1F–B1)"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.elev-hall",
+   "properties": {
+    "id": "tpe.c.elev-hall",
+    "kind": "elevator",
+    "stops": [
+     "tpe.n.f1el",
+     "tpe.n.b1el"
+    ],
+    "direction": "both",
+    "accessible": true,
+    "name": {
+     "zh-TW": "大廳電梯（1F–B1）",
+     "en": "Hall elevator (1F–B1)"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.esc-thsr",
+   "properties": {
+    "id": "tpe.c.esc-thsr",
+    "kind": "escalator",
+    "stops": [
+     "tpe.n.tesc",
+     "tpe.n.pte"
+    ],
+    "direction": "both",
+    "accessible": false,
+    "name": {
+     "zh-TW": "高鐵月台電扶梯",
+     "en": "THSR platform escalator"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.elev-thsr",
+   "properties": {
+    "id": "tpe.c.elev-thsr",
+    "kind": "elevator",
+    "stops": [
+     "tpe.n.tel",
+     "tpe.n.ptl"
+    ],
+    "direction": "both",
+    "accessible": true,
+    "name": {
+     "zh-TW": "高鐵月台電梯",
+     "en": "THSR platform elevator"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.esc-tra",
+   "properties": {
+    "id": "tpe.c.esc-tra",
+    "kind": "escalator",
+    "stops": [
+     "tpe.n.resc",
+     "tpe.n.pre"
+    ],
+    "direction": "both",
+    "accessible": false,
+    "name": {
+     "zh-TW": "台鐵月台電扶梯",
+     "en": "TRA platform escalator"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.elev-tra",
+   "properties": {
+    "id": "tpe.c.elev-tra",
+    "kind": "elevator",
+    "stops": [
+     "tpe.n.rel",
+     "tpe.n.prl"
+    ],
+    "direction": "both",
+    "accessible": true,
+    "name": {
+     "zh-TW": "台鐵月台電梯",
+     "en": "TRA platform elevator"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.esc-metro",
+   "properties": {
+    "id": "tpe.c.esc-metro",
+    "kind": "escalator",
+    "stops": [
+     "tpe.n.mesc",
+     "tpe.n.blesc"
+    ],
+    "direction": "both",
+    "accessible": false,
+    "name": {
+     "zh-TW": "捷運電扶梯（B1–B3）",
+     "en": "MRT escalator (B1–B3)"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.elev-metro",
+   "properties": {
+    "id": "tpe.c.elev-metro",
+    "kind": "elevator",
+    "stops": [
+     "tpe.n.mel",
+     "tpe.n.blel"
+    ],
+    "direction": "both",
+    "accessible": true,
+    "name": {
+     "zh-TW": "捷運電梯（B1–B3）",
+     "en": "MRT elevator (B1–B3)"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.esc-bl-r",
+   "properties": {
+    "id": "tpe.c.esc-bl-r",
+    "kind": "escalator",
+    "stops": [
+     "tpe.n.bldnesc",
+     "tpe.n.rdesc"
+    ],
+    "direction": "both",
+    "accessible": false,
+    "name": {
+     "zh-TW": "板南線往淡水信義線電扶梯",
+     "en": "Bannan to Tamsui-Xinyi escalator"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "id": "tpe.c.elev-bl-r",
+   "properties": {
+    "id": "tpe.c.elev-bl-r",
+    "kind": "elevator",
+    "stops": [
+     "tpe.n.bldnel",
+     "tpe.n.rdel"
+    ],
+    "direction": "both",
+    "accessible": true,
+    "name": {
+     "zh-TW": "板南線往淡水信義線電梯",
+     "en": "Bannan to Tamsui-Xinyi elevator"
+    }
+   },
+   "geometry": null
+  }
+ ]
+}
