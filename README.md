@@ -10,7 +10,8 @@
 | --- | --- |
 | `docs/research.md` | 產品與技術研究（規劃草案，2026-12-13） |
 | `docs/mvp-plan.md` | MVP 規劃：範圍、切片、驗收標準、里程碑、描圖清單、GeoJSON 資料結構草案、風險與待決定事項 |
-| `mockup/index.html` | 可點的導航示意網頁，單一 HTML 檔，直接用瀏覽器開啟即可 |
+| `docs/mcp-spec.md` | MCP 規格（MVP）：獨立的空間導航 MCP 服務、5 個唯讀 tool 的輸入輸出 |
+| `mockup/index.html` | 可點的導航示意網頁，單一 HTML 檔，直接用瀏覽器開啟即可；有各系統的顏色識別與當層圖例 |
 
 ## 注意事項
 

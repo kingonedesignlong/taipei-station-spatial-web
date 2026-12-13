@@ -9,7 +9,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#eef1f4,#0e141a);--card:light-dark(#ffffff,#18212a);--ink:light-dark(#13202c,#e8eef3);--mute:light-dark(#5a6875,#9fb0bf);
 --line:light-dark(#d5dce3,#2a3642);--brand:light-dark(#0b57a4,#5aa7f0);--brandbg:light-dark(#0b57a4,#0d3c6e);
---route:#e8541e;--acc:light-dark(#0072ce,#4fb0ff);
+--route:light-dark(#7c3aed,#a78bfa);--tra:light-dark(#1d3f8f,#86a3ea);--hsr:light-dark(#d9600f,#ff9a4d);--bl:light-dark(#0070bd,#4fa8e8);--rd:light-dark(#d0002a,#ff6b7f);--mrt:light-dark(#4b5b6b,#a9b8c6);--exit:light-dark(#2e7d32,#6cc070);--svc:light-dark(#0f7f80,#4cc7c4);--gen:light-dark(#6b7782,#93a3b1);--acc:light-dark(#0072ce,#4fb0ff);
 --hall:light-dark(#ffffff,#1d2833);--hall2:light-dark(#e3e9ef,#26333f);--paid:light-dark(#fff1e8,#33261f);--plat:light-dark(#e9eef9,#1f2a3a);--street:light-dark(#d9dde1,#2b323a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -36,10 +36,15 @@ button.pri{background:var(--route);border-color:var(--route);color:#fff;font-wei
 .map text{font-size:9px;fill:var(--mute)}
 .map .lbl{fill:var(--ink);font-size:8.5px;font-weight:500}
 .map .poi{cursor:pointer}
-.map .poi circle{fill:var(--card);stroke:var(--brand);stroke-width:1.4}
-.map .poi .g{fill:var(--brand);font-size:7.5px;font-weight:700}
-.map .poi.sel circle{fill:var(--brand)}.map .poi.sel .g{fill:#fff}
-.map .poi.on circle{stroke:var(--route);stroke-width:2.2}
+.map .poi circle{fill:var(--card);stroke:var(--c,var(--brand));stroke-width:1.8}
+.map .poi .g{fill:var(--c,var(--brand));font-size:7.5px;font-weight:700}
+.map .poi.sel circle{fill:var(--c,var(--brand))}.map .poi.sel .g{fill:#fff}
+.map .poi.on circle{stroke-width:3.2}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:13px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:13px;height:13px;border-radius:50%;border:3px solid;display:inline-block;flex:none}
+.legend i.ln{border-radius:2px;height:5px;width:16px;border-width:0}
+.tabs .chip{width:10px;height:10px;border-radius:3px;flex:none}
 .note{font-size:13px;color:var(--mute);margin:8px 0 0}
 h2{font-size:17px;margin:0 0 8px}
 .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -68,6 +73,7 @@ ol li small{color:var(--mute);font-size:13px}
   </div>
   <div class="tabs" id="tabs" role="toolbar" aria-label="切換樓層" style="margin-top:10px"></div>
   <svg class="map" id="map" viewBox="0 0 400 260" role="img" aria-label="樓層示意圖"></svg>
+  <div class="legend" id="legend" aria-label="顏色圖例"></div>
   <p class="note">示意資料：樓層形狀、位置、距離與時間都是自己畫的示意，不是台鐵、高鐵或台北捷運的官方平面圖。</p>
  </main>
  <aside class="side" style="display:grid;gap:12px">
@@ -127,6 +133,11 @@ const adj={};Object.keys(N).forEach(k=>adj[k]=[]);
 for(const[a,b]of W){const d=Math.hypot(N[a][1]-N[b][1],N[a][2]-N[b][2])*M;adj[a].push({to:b,m:d,s:d/SPD});adj[b].push({to:a,m:d,s:d/SPD})}
 for(const[a,b,t,l]of V){const[m,s]=VC[t];adj[a].push({to:b,m,s,t,l});adj[b].push({to:a,m,s,t,l})}
 const POI=Object.keys(N).filter(k=>N[k][4]!=='path');
+const SYS={tra:['台鐵','var(--tra)'],hsr:['高鐵','var(--hsr)'],bl:['捷運板南線（藍線）','var(--bl)'],rd:['捷運淡水信義線（紅線）','var(--rd)'],mrt:['捷運共用（出口、閘門）','var(--mrt)'],exit:['車站出入口','var(--exit)'],svc:['服務設施','var(--svc)'],gen:['車站共用動線','var(--gen)']};
+const SG={tra:'f1tra rg rin resc rel pre prl rp',hsr:'f1th tk tg tin tesc tel pte ptl tp',bl:'blesc blel bldnesc bldnel blp',rd:'rdesc rdel rdp',mrt:'mg min mesc mel m3 m3el m4 m4el b1m3 b1m3el b1m4 b1m4el',exit:'f1n f1s'};
+const sysOf={};for(const[s,l]of Object.entries(SG))l.split(' ').forEach(k=>sysOf[k]=s);
+const sys=k=>sysOf[k]||(['wc','awc','info','aed','food'].includes(N[k][4])?'svc':'gen');
+const FLC={BL:'var(--bl)',RL:'var(--rd)',M:'var(--mrt)'};
 function route(s,e,acc){const D={},P={},Q=new Set(Object.keys(N));for(const k of Q)D[k]=Infinity;D[s]=0;
  while(Q.size){let u=null;for(const k of Q)if(u===null||D[k]<D[u])u=k;if(D[u]===Infinity)break;Q.delete(u);if(u===e)break;
   for(const x of adj[u]){if(acc&&x.t&&x.t!=='elev')continue;const nd=D[u]+x.s;if(nd<D[x.to]){D[x.to]=nd;P[x.to]={from:u,e:x}}}}
@@ -137,19 +148,20 @@ function opts(sel,v){sel.innerHTML=FL.map(f=>`<optgroup label="${f.n}">`+POI.fil
 const SH={
  M:`<rect x="0" y="40" width="400" height="56" fill="var(--street)"/><text x="12" y="72">地面道路（示意）</text><rect x="60" y="100" width="90" height="40" rx="6" fill="var(--hall2)"/><rect x="255" y="100" width="89" height="40" rx="6" fill="var(--hall2)"/><text x="60" y="158">M3 出口建物</text><text x="290" y="158">M4 出口建物</text><text x="12" y="240">往下接 B1 地下通道</text>`,
  F1:`<rect x="30" y="30" width="340" height="200" rx="10" fill="var(--hall)" stroke="var(--line)"/><rect x="140" y="110" width="120" height="50" rx="6" fill="var(--hall2)"/><text x="40" y="48">台北車站 1F（示意）</text>`,
- B1:`<rect x="15" y="40" width="370" height="200" rx="10" fill="var(--hall)" stroke="var(--line)"/><rect x="20" y="158" width="130" height="78" rx="6" fill="var(--paid)"/><rect x="250" y="158" width="130" height="78" rx="6" fill="var(--paid)"/><line x1="20" y1="158" x2="150" y2="158" stroke="var(--route)" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="250" y1="158" x2="380" y2="158" stroke="var(--route)" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="255" y="42" width="128" height="50" rx="6" fill="var(--paid)"/><line x1="255" y1="92" x2="383" y2="92" stroke="var(--route)" stroke-width="1.5" stroke-dasharray="4 3"/><text x="326" y="88">捷運付費區</text><text x="24" y="54">B1 轉乘大廳（示意）</text><text x="24" y="250">高鐵付費區</text><text x="320" y="250">台鐵付費區</text>`,
- BL:`<rect x="20" y="40" width="360" height="150" rx="10" fill="var(--plat)" stroke="var(--line)"/><rect x="20" y="186" width="360" height="5" fill="#0070bd"/><rect x="20" y="196" width="360" height="22" fill="var(--street)"/><text x="28" y="56">B3 板南線月台（示意）</text><text x="28" y="211">← 往頂埔</text><text x="372" y="211" text-anchor="end">往南港展覽館 →</text>`,
- RL:`<rect x="20" y="40" width="360" height="150" rx="10" fill="var(--plat)" stroke="var(--line)"/><rect x="20" y="186" width="360" height="5" fill="#e3002c"/><rect x="20" y="196" width="360" height="22" fill="var(--street)"/><text x="28" y="56">B4 淡水信義線月台（示意）</text><text x="28" y="211">← 往淡水</text><text x="372" y="211" text-anchor="end">往象山 →</text>`,
- P:`<rect x="20" y="60" width="170" height="160" rx="10" fill="var(--plat)" stroke="var(--line)"/><rect x="210" y="60" width="170" height="160" rx="10" fill="var(--plat)" stroke="var(--line)"/><rect x="20" y="200" width="170" height="20" fill="var(--street)"/><rect x="210" y="200" width="170" height="20" fill="var(--street)"/><text x="28" y="50">高鐵月台（示意）</text><text x="218" y="50">台鐵月台（示意）</text><text x="28" y="214">軌道</text><text x="218" y="214">軌道</text>`};
+ B1:`<rect x="15" y="40" width="370" height="200" rx="10" fill="var(--hall)" stroke="var(--line)"/><rect x="20" y="158" width="130" height="78" rx="6" style="fill:color-mix(in srgb,var(--hsr) 16%,var(--hall))"/><rect x="250" y="158" width="130" height="78" rx="6" style="fill:color-mix(in srgb,var(--tra) 16%,var(--hall))"/><line x1="20" y1="158" x2="150" y2="158" stroke="var(--hsr)" stroke-width="1.8" stroke-dasharray="4 3"/><line x1="250" y1="158" x2="380" y2="158" stroke="var(--tra)" stroke-width="1.8" stroke-dasharray="4 3"/><rect x="255" y="42" width="128" height="50" rx="6" style="fill:color-mix(in srgb,var(--mrt) 16%,var(--hall))"/><line x1="255" y1="92" x2="383" y2="92" stroke="var(--mrt)" stroke-width="1.8" stroke-dasharray="4 3"/><text x="326" y="88" style="fill:var(--mrt);font-weight:700">捷運付費區</text><text x="24" y="54">B1 轉乘大廳（示意）</text><text x="24" y="250" style="fill:var(--hsr);font-weight:700">高鐵付費區</text><text x="320" y="250" style="fill:var(--tra);font-weight:700">台鐵付費區</text>`,
+ BL:`<rect x="20" y="40" width="360" height="150" rx="10" style="fill:color-mix(in srgb,var(--bl) 12%,var(--hall))" stroke="var(--line)"/><rect x="20" y="186" width="360" height="6" fill="var(--bl)"/><rect x="20" y="196" width="360" height="22" fill="var(--street)"/><text x="28" y="56">B3 板南線月台（示意）</text><text x="28" y="211">← 往頂埔</text><text x="372" y="211" text-anchor="end">往南港展覽館 →</text>`,
+ RL:`<rect x="20" y="40" width="360" height="150" rx="10" style="fill:color-mix(in srgb,var(--rd) 12%,var(--hall))" stroke="var(--line)"/><rect x="20" y="186" width="360" height="6" fill="var(--rd)"/><rect x="20" y="196" width="360" height="22" fill="var(--street)"/><text x="28" y="56">B4 淡水信義線月台（示意）</text><text x="28" y="211">← 往淡水</text><text x="372" y="211" text-anchor="end">往象山 →</text>`,
+ P:`<rect x="20" y="60" width="170" height="160" rx="10" style="fill:color-mix(in srgb,var(--hsr) 12%,var(--hall))" stroke="var(--line)"/><rect x="210" y="60" width="170" height="160" rx="10" style="fill:color-mix(in srgb,var(--tra) 12%,var(--hall))" stroke="var(--line)"/><rect x="20" y="200" width="170" height="20" fill="var(--street)"/><rect x="210" y="200" width="170" height="20" fill="var(--street)"/><rect x="20" y="194" width="170" height="6" fill="var(--hsr)"/><rect x="210" y="194" width="170" height="6" fill="var(--tra)"/><text x="28" y="50" style="fill:var(--hsr);font-weight:700">高鐵月台（示意）</text><text x="218" y="50" style="fill:var(--tra);font-weight:700">台鐵月台（示意）</text><text x="28" y="214">軌道</text><text x="218" y="214">軌道</text>`};
 function draw(){const r=st.r,f=st.floor;let h=SH[f];
  if(r){const seg=[];let cur=[];r.path.forEach((k,i)=>{if(N[k][0]===f){cur.push(k)}else{if(cur.length)seg.push(cur);cur=[]}});if(cur.length)seg.push(cur);
   h+=seg.filter(s=>s.length>1).map(s=>`<polyline class="rt" points="${s.map(k=>N[k][1]+','+N[k][2]).join(' ')}" fill="none" stroke="${st.acc?'var(--acc)':'var(--route)'}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}
  const on=new Set(r?r.path:[]);
- h+=POI.filter(k=>N[k][0]===f).map(k=>{const[,x,y,n,t]=N[k];const g=G[t];return `<g class="poi${st.sel===k?' sel':''}${on.has(k)?' on':''}" data-k="${k}" tabindex="0" role="button" aria-label="${n}"><circle cx="${x}" cy="${y}" r="9"/><text class="g" x="${x}" y="${y+2.6}" text-anchor="middle"${g.length>1?' style="font-size:5.5px"':''}>${g}</text><text class="lbl" x="${x}" y="${y-12}" text-anchor="middle">${n}</text></g>`}).join('');
+ h+=POI.filter(k=>N[k][0]===f).map(k=>{const[,x,y,n,t]=N[k];const g=G[t];return `<g class="poi${st.sel===k?' sel':''}${on.has(k)?' on':''}" style="--c:${SYS[sys(k)][1]}" data-k="${k}" tabindex="0" role="button" aria-label="${n}"><circle cx="${x}" cy="${y}" r="9"/><text class="g" x="${x}" y="${y+2.6}" text-anchor="middle"${g.length>1?' style="font-size:5.5px"':''}>${g}</text><text class="lbl" x="${x}" y="${y-12}" text-anchor="middle">${n}</text></g>`}).join('');
  for(const[k,c]of[[st.from,'起'],[st.to,'終']]){if(r&&N[k][0]===f){const[,x,y]=N[k];h+=`<g pointer-events="none"><circle cx="${x+10}" cy="${y+9}" r="6.5" fill="var(--route)"/><text x="${x+10}" y="${y+11.6}" text-anchor="middle" style="fill:#fff;font-size:7px;font-weight:700">${c}</text></g>`}}
  $('map').innerHTML=h;
+ $('legend').innerHTML=[...new Set(POI.filter(k=>N[k][0]===f).map(sys))].map(s=>`<span><i style="border-color:${SYS[s][1]}"></i>${SYS[s][0]}</span>`).join('')+'<span><i class="ln" style="background:var(--route)"></i>建議路線</span>';
  const fls=new Set(r?r.path.map(k=>N[k][0]):[]);
- $('tabs').innerHTML=FL.map(x=>`<button aria-pressed="${x.id===f}" data-f="${x.id}">${x.n}${fls.has(x.id)?'<span class="dot" aria-label="路線經過"></span>':''}</button>`).join('')}
+ $('tabs').innerHTML=FL.map(x=>`<button aria-pressed="${x.id===f}" data-f="${x.id}">${FLC[x.id]?`<span class="chip" style="background:${FLC[x.id]}"></span>`:''}${x.n}${fls.has(x.id)?'<span class="dot" aria-label="路線經過"></span>':''}</button>`).join('')}
 function steps(){const r=st.r;if(!r){$('steps').innerHTML='<li>找不到路線，換個起終點或關掉無障礙試試。</li>';['sDist','sTime','sFl'].forEach(i=>$(i).textContent='–');return}
  const out=[];let i=0,tm=0,ts=0;const p=r.path,e=r.edges;
  while(i<p.length-1){if(e[i].t){out.push({f:N[p[i+1]][0],t:`${e[i].l}到${flName(N[p[i+1]][0])}`,m:`抵達${N[p[i+1]][3]}`});tm+=e[i].m;ts+=e[i].s;i++;continue}
@@ -161,7 +173,7 @@ function steps(){const r=st.r;if(!r){$('steps').innerHTML='<li>找不到路線�
 function link(){const h=`r-${st.from}-to-${st.to}${st.acc?'-acc':''}`;return location.href.split('#')[0]+'#'+h}
 function update(push){st.r=route(st.from,st.to,st.acc);$('from').value=st.from;$('to').value=st.to;$('acc').checked=st.acc;draw();steps();$('share').value=link();
  if(push){try{history.replaceState(null,'','#'+link().split('#')[1])}catch(x){}}}
-function select(k){st.sel=k;st.floor=N[k][0];const[f,,,n,t]=N[k];$('detail').hidden=false;$('dName').textContent=n;$('dInfo').textContent=`${flName(f)}・${KN[t]}・示意位置`;draw()}
+function select(k){st.sel=k;st.floor=N[k][0];const[f,,,n,t]=N[k];$('detail').hidden=false;$('dName').textContent=n;$('dInfo').textContent=`${flName(f)}・${SYS[sys(k)][0]}・${KN[t]}・示意位置`;draw()}
 function fromHash(){const m=/^#r-([a-z0-9]+)-to-([a-z0-9]+)(-acc)?$/i.exec(location.hash);if(m&&N[m[1]]&&N[m[2]]){st.from=m[1];st.to=m[2];st.acc=!!m[3];st.floor=N[m[1]][0]}}
 opts($('from'),st.from);opts($('to'),st.to);fromHash();update(false);
 $('map').addEventListener('click',ev=>{const g=ev.target.closest('.poi');if(g)select(g.dataset.k)});
