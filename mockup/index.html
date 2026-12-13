@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>台北車站導航示意</title>
+<meta name="claude:search" content="一個可點的室內導航示意網頁，用簡化的樓層圖示範台北車站主站體與捷運紅線、藍線月台的跨樓層路線。可以切換樓層、搜尋設施、點地點設為起點或終點，看到捷運出口到高鐵月台的路線、距離與步行時間，也有無障礙路線與分享連結。所有圖形與數字都是示意資料。">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#eef1f4,#0e141a);--card:light-dark(#ffffff,#18212a);--ink:light-dark(#13202c,#e8eef3);--mute:light-dark(#5a6875,#9fb0bf);
+--line:light-dark(#d5dce3,#2a3642);--brand:light-dark(#0b57a4,#5aa7f0);--brandbg:light-dark(#0b57a4,#0d3c6e);
+--route:#e8541e;--acc:light-dark(#0072ce,#4fb0ff);
+--hall:light-dark(#ffffff,#1d2833);--hall2:light-dark(#e3e9ef,#26333f);--paid:light-dark(#fff1e8,#33261f);--plat:light-dark(#e9eef9,#1f2a3a);--street:light-dark(#d9dde1,#2b323a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+header{background:var(--brandbg);color:#fff;padding:12px max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header h1{font-size:20px;line-height:1.1;margin:0;font-weight:700}
+.tag{font-size:13px;background:#fff;color:#0b57a4;border-radius:99px;padding:2px 10px;font-weight:700}
+.wrap{max-width:1240px;margin:0 auto;padding:12px 16px 24px;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.wrap{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start}.side{position:sticky;top:12px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.search{position:relative}
+input[type=search],select{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:44px}
+input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#results{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:4px}
+#results button{width:100%;text-align:start;justify-content:flex-start}
+button{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+button.pri{background:var(--route);border-color:var(--route);color:#fff;font-weight:700}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.tabs button{flex:none;border-radius:99px}
+.tabs button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.tabs .dot{width:8px;height:8px;border-radius:50%;background:var(--route)}
+.map{width:100%;height:auto;display:block;border-radius:12px;background:var(--bg);margin-top:10px;touch-action:manipulation}
+.map text{font-size:9px;fill:var(--mute)}
+.map .lbl{fill:var(--ink);font-size:8.5px;font-weight:500}
+.map .poi{cursor:pointer}
+.map .poi circle{fill:var(--card);stroke:var(--brand);stroke-width:1.4}
+.map .poi .g{fill:var(--brand);font-size:7.5px;font-weight:700}
+.map .poi.sel circle{fill:var(--brand)}.map .poi.sel .g{fill:#fff}
+.map .poi.on circle{stroke:var(--route);stroke-width:2.2}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+h2{font-size:17px;margin:0 0 8px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row>select{flex:1 1 160px}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.sum div{background:var(--bg);border-radius:10px;padding:8px}
+.sum b{display:block;font-size:24px;line-height:1.1}
+.sum span{font-size:13px;color:var(--mute)}
+ol{margin:0;padding-inline-start:22px;display:grid;gap:6px}
+ol li button{border:0;padding:4px 0;min-height:36px;text-align:start;background:none;display:block;width:100%}
+ol li small{color:var(--mute);font-size:13px}
+.sw{display:flex;align-items:center;gap:8px;min-height:44px}
+.sw input{width:22px;height:22px;accent-color:var(--acc)}
+#detail[hidden]{display:none}
+#share{width:100%;font-size:14px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin-top:8px}
+@media (prefers-reduced-motion:no-preference){.rt{stroke-dasharray:6 4;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-10}}}
+</style>
+</head>
+<body>
+<header><h1>台北車站導航</h1><span class="tag">示意資料</span></header>
+<div class="wrap">
+ <main class="card">
+  <div class="search">
+   <input type="search" id="q" placeholder="搜尋設施、出口、月台" aria-label="搜尋地點" autocomplete="off">
+   <ul id="results"></ul>
+  </div>
+  <div class="tabs" id="tabs" role="toolbar" aria-label="切換樓層" style="margin-top:10px"></div>
+  <svg class="map" id="map" viewBox="0 0 400 260" role="img" aria-label="樓層示意圖"></svg>
+  <p class="note">示意資料：樓層形狀、位置、距離與時間都是自己畫的示意，不是台鐵、高鐵或台北捷運的官方平面圖。</p>
+ </main>
+ <aside class="side" style="display:grid;gap:12px">
+  <section class="card" id="detail" hidden>
+   <h2 id="dName"></h2>
+   <p class="note" id="dInfo" style="margin:0 0 10px"></p>
+   <div class="row"><button id="asStart">設為起點</button><button id="asEnd" class="pri">設為終點</button></div>
+  </section>
+  <section class="card">
+   <h2>路線</h2>
+   <div class="row" id="presets" style="margin-bottom:10px"><button data-r="m3-to-tp">M3 → 高鐵</button><button data-r="blp-to-tp">藍線 → 高鐵</button><button data-r="rdp-to-rp">紅線 → 台鐵</button></div>
+   <div style="display:grid;gap:8px">
+    <label class="row"><span style="width:3em">起點</span><select id="from"></select></label>
+    <label class="row"><span style="width:3em">終點</span><select id="to"></select></label>
+    <div class="row"><button id="swap">起終點對調</button><label class="sw"><input type="checkbox" id="acc">無障礙路線（只搭電梯）</label></div>
+   </div>
+   <div class="sum"><div><b id="sDist"></b><span>公尺</span></div><div><b id="sTime"></b><span>分鐘步行</span></div><div><b id="sFl"></b><span>個樓層</span></div></div>
+   <ol id="steps"></ol>
+   <div class="row" style="margin-top:12px"><button id="copy">複製分享連結</button><span class="note" id="cmsg" style="margin:0"></span></div>
+   <input id="share" readonly aria-label="分享連結">
+  </section>
+ </aside>
+</div>
+<script>
+{
+const FL=[{id:'F1',n:'1F 大廳'},{id:'B1',n:'B1 轉乘大廳'},{id:'P',n:'台鐵高鐵月台層'},{id:'BL',n:'B3 板南線（藍線）'},{id:'RL',n:'B4 淡水信義線（紅線）'},{id:'M',n:'捷運 M 出口'}];
+const flName=id=>FL.find(f=>f.id===id).n;
+// kind: exit, ticket, info, wc, awc, aed, food, gate, elev, esc, stair, plat, path
+const G={exit:'出',ticket:'票',info:'服',wc:'廁',awc:'無',aed:'AED',food:'食',gate:'閘',elev:'梯',esc:'扶',stair:'階',plat:'台'};
+const KN={exit:'出入口',ticket:'售票處',info:'服務台',wc:'廁所',awc:'無障礙廁所',aed:'AED',food:'餐飲',gate:'閘門',elev:'電梯',esc:'電扶梯',stair:'樓梯',plat:'月台'};
+const N={
+ m3:['M',80,120,'捷運 M3 出口','exit'],m3el:['M',125,120,'M3 出口電梯','elev'],m4:['M',320,120,'捷運 M4 出口','exit'],m4el:['M',275,120,'M4 出口電梯','elev'],
+ f1n:['F1',200,42,'北側出入口','exit'],f1s:['F1',200,228,'南側出入口','exit'],f1h:['F1',200,135,'1F 大廳','path'],
+ f1tra:['F1',300,100,'台鐵售票處','ticket'],f1th:['F1',100,100,'高鐵售票處（1F）','ticket'],f1info:['F1',200,95,'1F 服務台','info'],
+ f1esc:['F1',235,175,'往 B1 電扶梯','esc'],f1el:['F1',165,175,'往 B1 電梯','elev'],f1wc:['F1',320,195,'1F 廁所','wc'],
+ b1m3:['B1',45,110,'M3 通道口','exit'],b1m3el:['B1',45,145,'M3 電梯（B1）','elev'],b1m4:['B1',355,110,'M4 通道口','exit'],b1m4el:['B1',355,145,'M4 電梯（B1）','elev'],
+ b1w:['B1',115,120,'西側通道','path'],b1c:['B1',200,125,'轉乘大廳','path'],b1e:['B1',285,120,'東側通道','path'],
+ info:['B1',200,80,'B1 服務台','info'],aed:['B1',235,80,'AED','aed'],wc:['B1',165,200,'B1 廁所','wc'],awc:['B1',195,200,'B1 無障礙廁所','awc'],
+ food:['B1',235,200,'便當店（示意）','food'],tk:['B1',125,70,'高鐵售票處','ticket'],
+ tg:['B1',115,170,'高鐵進站閘門','gate'],tin:['B1',90,200,'高鐵閘門內','path'],tesc:['B1',60,222,'往高鐵月台電扶梯','esc'],tel:['B1',120,225,'往高鐵月台電梯','elev'],
+ rg:['B1',285,170,'台鐵進站閘門','gate'],rin:['B1',310,200,'台鐵閘門內','path'],resc:['B1',340,222,'往台鐵月台電扶梯','esc'],rel:['B1',280,225,'往台鐵月台電梯','elev'],
+ b1esc:['B1',230,150,'往 1F 電扶梯','esc'],b1el:['B1',170,150,'往 1F 電梯','elev'],
+ mg:['B1',285,92,'捷運進站閘門','gate'],min:['B1',330,82,'捷運閘門內','path'],mesc:['B1',296,62,'捷運電扶梯（B1）','esc'],mel:['B1',358,62,'捷運電梯（B1）','elev'],
+ blesc:['BL',80,80,'板南線電扶梯口','esc'],blel:['BL',150,112,'板南線電梯口','elev'],bldnesc:['BL',270,80,'往紅線電扶梯','esc'],bldnel:['BL',330,112,'往紅線電梯','elev'],blp:['BL',200,160,'板南線月台','plat'],
+ rdesc:['RL',270,80,'紅線電扶梯口','esc'],rdel:['RL',330,112,'紅線電梯口','elev'],rdp:['RL',200,160,'淡水信義線月台','plat'],
+ pte:['P',60,85,'高鐵電扶梯口','esc'],ptl:['P',125,85,'高鐵電梯口','elev'],tp:['P',100,160,'高鐵月台','plat'],
+ pre:['P',340,85,'台鐵電扶梯口','esc'],prl:['P',275,85,'台鐵電梯口','elev'],rp:['P',300,160,'台鐵月台','plat']};
+const W=[['m3','m3el'],['m4','m4el'],['b1m4el','b1e'],['f1n','f1h'],['f1s','f1h'],['f1h','f1tra'],['f1h','f1th'],['f1h','f1info'],['f1h','f1esc'],['f1h','f1el'],['f1h','f1wc'],
+ ['b1m3','b1w'],['b1m3el','b1w'],['b1w','b1c'],['b1c','b1e'],['b1e','b1m4'],['b1c','info'],['info','aed'],['b1w','tk'],['b1c','wc'],['b1c','awc'],['b1c','food'],
+ ['b1w','tg'],['tg','tin'],['tin','tesc'],['tin','tel'],['b1e','rg'],['rg','rin'],['rin','resc'],['rin','rel'],['b1c','b1esc'],['b1c','b1el'],
+ ['b1e','mg'],['mg','min'],['min','mesc'],['min','mel'],['blesc','blp'],['blel','blp'],['bldnesc','blp'],['bldnel','blp'],['rdesc','rdp'],['rdel','rdp'],['pte','tp'],['ptl','tp'],['pre','rp'],['prl','rp']];
+// vertical connectors: [a,b,type,label]
+const V=[['m3','b1m3','stair','走樓梯'],['m3el','b1m3el','elev','搭電梯'],['m4','b1m4','stair','走樓梯'],['m4el','b1m4el','elev','搭電梯'],['f1esc','b1esc','esc','搭電扶梯'],['f1el','b1el','elev','搭電梯'],
+ ['tesc','pte','esc','搭電扶梯'],['mesc','blesc','esc','搭電扶梯'],['mel','blel','elev','搭電梯'],['bldnesc','rdesc','esc','搭電扶梯'],['bldnel','rdel','elev','搭電梯'],['tel','ptl','elev','搭電梯'],['resc','pre','esc','搭電扶梯'],['rel','prl','elev','搭電梯']];
+const M=0.6, SPD=1.2, VC={stair:[12,20],esc:[12,30],elev:[4,90]};
+const adj={};Object.keys(N).forEach(k=>adj[k]=[]);
+for(const[a,b]of W){const d=Math.hypot(N[a][1]-N[b][1],N[a][2]-N[b][2])*M;adj[a].push({to:b,m:d,s:d/SPD});adj[b].push({to:a,m:d,s:d/SPD})}
+for(const[a,b,t,l]of V){const[m,s]=VC[t];adj[a].push({to:b,m,s,t,l});adj[b].push({to:a,m,s,t,l})}
+const POI=Object.keys(N).filter(k=>N[k][4]!=='path');
+function route(s,e,acc){const D={},P={},Q=new Set(Object.keys(N));for(const k of Q)D[k]=Infinity;D[s]=0;
+ while(Q.size){let u=null;for(const k of Q)if(u===null||D[k]<D[u])u=k;if(D[u]===Infinity)break;Q.delete(u);if(u===e)break;
+  for(const x of adj[u]){if(acc&&x.t&&x.t!=='elev')continue;const nd=D[u]+x.s;if(nd<D[x.to]){D[x.to]=nd;P[x.to]={from:u,e:x}}}}
+ if(D[e]===Infinity)return null;const path=[e],edges=[];let c=e;while(c!==s){edges.unshift(P[c].e);c=P[c].from;path.unshift(c)}return{path,edges}}
+const $=id=>document.getElementById(id);
+const st={floor:'M',from:'m3',to:'tp',acc:false,sel:null,r:null};
+function opts(sel,v){sel.innerHTML=FL.map(f=>`<optgroup label="${f.n}">`+POI.filter(k=>N[k][0]===f.id).map(k=>`<option value="${k}">${N[k][3]}</option>`).join('')+'</optgroup>').join('');sel.value=v}
+const SH={
+ M:`<rect x="0" y="40" width="400" height="56" fill="var(--street)"/><text x="12" y="72">地面道路（示意）</text><rect x="60" y="100" width="90" height="40" rx="6" fill="var(--hall2)"/><rect x="255" y="100" width="89" height="40" rx="6" fill="var(--hall2)"/><text x="60" y="158">M3 出口建物</text><text x="290" y="158">M4 出口建物</text><text x="12" y="240">往下接 B1 地下通道</text>`,
+ F1:`<rect x="30" y="30" width="340" height="200" rx="10" fill="var(--hall)" stroke="var(--line)"/><rect x="140" y="110" width="120" height="50" rx="6" fill="var(--hall2)"/><text x="40" y="48">台北車站 1F（示意）</text>`,
+ B1:`<rect x="15" y="40" width="370" height="200" rx="10" fill="var(--hall)" stroke="var(--line)"/><rect x="20" y="158" width="130" height="78" rx="6" fill="var(--paid)"/><rect x="250" y="158" width="130" height="78" rx="6" fill="var(--paid)"/><line x1="20" y1="158" x2="150" y2="158" stroke="var(--route)" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="250" y1="158" x2="380" y2="158" stroke="var(--route)" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="255" y="42" width="128" height="50" rx="6" fill="var(--paid)"/><line x1="255" y1="92" x2="383" y2="92" stroke="var(--route)" stroke-width="1.5" stroke-dasharray="4 3"/><text x="326" y="88">捷運付費區</text><text x="24" y="54">B1 轉乘大廳（示意）</text><text x="24" y="250">高鐵付費區</text><text x="320" y="250">台鐵付費區</text>`,
+ BL:`<rect x="20" y="40" width="360" height="150" rx="10" fill="var(--plat)" stroke="var(--line)"/><rect x="20" y="186" width="360" height="5" fill="#0070bd"/><rect x="20" y="196" width="360" height="22" fill="var(--street)"/><text x="28" y="56">B3 板南線月台（示意）</text><text x="28" y="211">← 往頂埔</text><text x="372" y="211" text-anchor="end">往南港展覽館 →</text>`,
+ RL:`<rect x="20" y="40" width="360" height="150" rx="10" fill="var(--plat)" stroke="var(--line)"/><rect x="20" y="186" width="360" height="5" fill="#e3002c"/><rect x="20" y="196" width="360" height="22" fill="var(--street)"/><text x="28" y="56">B4 淡水信義線月台（示意）</text><text x="28" y="211">← 往淡水</text><text x="372" y="211" text-anchor="end">往象山 →</text>`,
+ P:`<rect x="20" y="60" width="170" height="160" rx="10" fill="var(--plat)" stroke="var(--line)"/><rect x="210" y="60" width="170" height="160" rx="10" fill="var(--plat)" stroke="var(--line)"/><rect x="20" y="200" width="170" height="20" fill="var(--street)"/><rect x="210" y="200" width="170" height="20" fill="var(--street)"/><text x="28" y="50">高鐵月台（示意）</text><text x="218" y="50">台鐵月台（示意）</text><text x="28" y="214">軌道</text><text x="218" y="214">軌道</text>`};
+function draw(){const r=st.r,f=st.floor;let h=SH[f];
+ if(r){const seg=[];let cur=[];r.path.forEach((k,i)=>{if(N[k][0]===f){cur.push(k)}else{if(cur.length)seg.push(cur);cur=[]}});if(cur.length)seg.push(cur);
+  h+=seg.filter(s=>s.length>1).map(s=>`<polyline class="rt" points="${s.map(k=>N[k][1]+','+N[k][2]).join(' ')}" fill="none" stroke="${st.acc?'var(--acc)':'var(--route)'}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}
+ const on=new Set(r?r.path:[]);
+ h+=POI.filter(k=>N[k][0]===f).map(k=>{const[,x,y,n,t]=N[k];const g=G[t];return `<g class="poi${st.sel===k?' sel':''}${on.has(k)?' on':''}" data-k="${k}" tabindex="0" role="button" aria-label="${n}"><circle cx="${x}" cy="${y}" r="9"/><text class="g" x="${x}" y="${y+2.6}" text-anchor="middle"${g.length>1?' style="font-size:5.5px"':''}>${g}</text><text class="lbl" x="${x}" y="${y-12}" text-anchor="middle">${n}</text></g>`}).join('');
+ for(const[k,c]of[[st.from,'起'],[st.to,'終']]){if(r&&N[k][0]===f){const[,x,y]=N[k];h+=`<g pointer-events="none"><circle cx="${x+10}" cy="${y+9}" r="6.5" fill="var(--route)"/><text x="${x+10}" y="${y+11.6}" text-anchor="middle" style="fill:#fff;font-size:7px;font-weight:700">${c}</text></g>`}}
+ $('map').innerHTML=h;
+ const fls=new Set(r?r.path.map(k=>N[k][0]):[]);
+ $('tabs').innerHTML=FL.map(x=>`<button aria-pressed="${x.id===f}" data-f="${x.id}">${x.n}${fls.has(x.id)?'<span class="dot" aria-label="路線經過"></span>':''}</button>`).join('')}
+function steps(){const r=st.r;if(!r){$('steps').innerHTML='<li>找不到路線，換個起終點或關掉無障礙試試。</li>';['sDist','sTime','sFl'].forEach(i=>$(i).textContent='–');return}
+ const out=[];let i=0,tm=0,ts=0;const p=r.path,e=r.edges;
+ while(i<p.length-1){if(e[i].t){out.push({f:N[p[i+1]][0],t:`${e[i].l}到${flName(N[p[i+1]][0])}`,m:`抵達${N[p[i+1]][3]}`});tm+=e[i].m;ts+=e[i].s;i++;continue}
+  let j=i,m=0,s=0,via=[];while(j<p.length-1&&!e[j].t){m+=e[j].m;s+=e[j].s;j++;if(j<p.length-1&&N[p[j]][4]==='gate')via.push(N[p[j]][3])}
+  out.push({f:N[p[i]][0],t:`從${N[p[i]][3]}走到${N[p[j]][3]}`,m:`約 ${Math.round(m)} 公尺${via.length?'，經'+via.join('、'):''}`});tm+=m;ts+=s;i=j}
+ out.push({f:N[p.at(-1)][0],t:`抵達${N[p.at(-1)][3]}`,m:flName(N[p.at(-1)][0])});
+ $('steps').innerHTML=out.map(o=>`<li><button data-f="${o.f}">${o.t}<br><small>${o.m}</small></button></li>`).join('');
+ $('sDist').textContent=Math.round(tm);$('sTime').textContent=Math.max(1,Math.round(ts/60));$('sFl').textContent=new Set(p.map(k=>N[k][0])).size}
+function link(){const h=`r-${st.from}-to-${st.to}${st.acc?'-acc':''}`;return location.href.split('#')[0]+'#'+h}
+function update(push){st.r=route(st.from,st.to,st.acc);$('from').value=st.from;$('to').value=st.to;$('acc').checked=st.acc;draw();steps();$('share').value=link();
+ if(push){try{history.replaceState(null,'','#'+link().split('#')[1])}catch(x){}}}
+function select(k){st.sel=k;st.floor=N[k][0];const[f,,,n,t]=N[k];$('detail').hidden=false;$('dName').textContent=n;$('dInfo').textContent=`${flName(f)}・${KN[t]}・示意位置`;draw()}
+function fromHash(){const m=/^#r-([a-z0-9]+)-to-([a-z0-9]+)(-acc)?$/i.exec(location.hash);if(m&&N[m[1]]&&N[m[2]]){st.from=m[1];st.to=m[2];st.acc=!!m[3];st.floor=N[m[1]][0]}}
+opts($('from'),st.from);opts($('to'),st.to);fromHash();update(false);
+$('map').addEventListener('click',ev=>{const g=ev.target.closest('.poi');if(g)select(g.dataset.k)});
+$('map').addEventListener('keydown',ev=>{const g=ev.target.closest('.poi');if(g&&(ev.key==='Enter'||ev.key===' ')){ev.preventDefault();select(g.dataset.k)}});
+$('tabs').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){st.floor=b.dataset.f;draw()}});
+$('steps').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){st.floor=b.dataset.f;draw();$('map').scrollIntoView({block:'nearest'})}});
+$('from').onchange=e=>{st.from=e.target.value;update(true)};$('to').onchange=e=>{st.to=e.target.value;update(true)};
+$('acc').onchange=e=>{st.acc=e.target.checked;update(true)};
+$('presets').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){const[a,c]=b.dataset.r.split('-to-');st.from=a;st.to=c;st.floor=N[a][0];update(true)}});
+$('swap').onclick=()=>{[st.from,st.to]=[st.to,st.from];st.floor=N[st.from][0];update(true)};
+$('asStart').onclick=()=>{if(st.sel){st.from=st.sel;update(true)}};$('asEnd').onclick=()=>{if(st.sel){st.to=st.sel;update(true)}};
+$('copy').onclick=()=>{const u=link();$('share').value=u;const ok=()=>{$('cmsg').textContent='已複製'},no=()=>{$('share').select();$('cmsg').textContent='請手動複製下方連結'};try{navigator.clipboard.writeText(u).then(ok,no)}catch(x){no()}};
+$('q').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();$('results').innerHTML=q?POI.filter(k=>(N[k][3]+KN[N[k][4]]+flName(N[k][0])).toLowerCase().includes(q)).slice(0,8).map(k=>`<li><button data-k="${k}">${N[k][3]}<small style="color:var(--mute)">・${flName(N[k][0])}</small></button></li>`).join('')||'<li class="note">找不到符合的地點</li>':''});
+$('results').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){select(b.dataset.k);$('results').innerHTML='';$('q').value=''}});
+window.addEventListener('hashchange',()=>{fromHash();update(false)});
+}
+</script>
+</body>
+</html>
