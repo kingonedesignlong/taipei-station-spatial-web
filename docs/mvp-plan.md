@@ -1,4 +1,4 @@
-<!-- 匯出自 Claude Doc「台北車站 Spatial Web + MCP｜MVP 規劃」（2026-12-13，rev 34）。最新版以原文件為準：https://claude.ai/artifact/HhT8sduoroRAr8rTwK1NXg -->
+<!-- 匯出自 Claude Doc「台北車站 Spatial Web + MCP｜MVP 規劃」（2026-12-13，rev 36）。最新版以原文件為準：https://claude.ai/artifact/HhT8sduoroRAr8rTwK1NXg -->
 
 # 台北車站 Spatial Web + MCP｜MVP 規劃
 
@@ -228,6 +228,6 @@ MVP 完成的定義是：下面每一條都在現場或測試裡實際跑過，�
 
 1. **已定：授權前先用官網圖做內部原型。** 你在 12/13 選了先做；原型只在團隊內部使用、不放公開網址，公開前仍要三家授權。
 2. **已定：從頭建 GeoJSON。** 你在 12/13 選了不沿用 Seeulair 平面圖編輯器；用 QGIS 描圖，網頁地圖用 MapLibre。
-3. **MCP 放哪裡：** 加進既有的 Seeulair 訪客 MCP（建議），還是另開一個獨立服務。
+3. **已定：另開獨立 MCP 服務。** 你在 12/13 選了另開，不併入 Seeulair 訪客 MCP，讓車站資料只給內部用；tool 寫法沿用 Seeulair 訪客 MCP。細節見「台北車站 Spatial Web｜MCP 規格（MVP）」。
 4. **暫緩：授權窗口。** 你在 12/13 決定先不處理授權。內部原型照計畫做，但任何公開網址仍要台鐵、高鐵、台北捷運三家授權。
 5. **後端人選：** 誰做路徑服務與 MCP，這決定 M3 何時開始。
